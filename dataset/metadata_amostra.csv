@@ -1,0 +1,601 @@
+arquivo,noticia_id,texto_original,fake,angulo,estilo_fonte,tamanho_fonte,cor_fonte,plano_fundo,sombra
+noticia626_amostra2.jpg,626,"Contra o distritão, deputado do PSOL distorce dado - Agência Pública",False,-10,AppleGaramond,40,azul_medio,azul,True
+noticia304_amostra1.jpg,304,"No WhatsApp, corrente pró-Bolsonaro traz informações falsas sobre reportagem da Veja | Aos Fatos",True,-5,KGSorryNotSorry,60,azul_medio,azul,True
+noticia735_amostra2.jpg,735,Quase todos os crimes violentos têm relação com drogas - Agência Pública,True,-10,ModernSerif,40,branco,azul,True
+noticia983_amostra2.jpg,983,#Verificamos: Denunciado por homicídio de Marielle não morava em uma das casas de Bolsonaro,True,-10,NixieOne,60,branco,azul,True
+noticia21_amostra1.jpg,21,Imagem da Paulista repleta de manifestantes não é de ato governista do dia 30 | Aos Fatos,True,-5,KGSorryNotSorry,40,branco,azul,False
+noticia390_amostra2.jpg,390,Verdades e mentiras misturam-se em corrente contra Haddad - Agência Pública,True,-5,TypeMachine,40,azul_medio,azul,False
+noticia585_amostra2.jpg,585,Marina Silva usa dados falsos e imprecisos em discurso - Agência Pública,False,-10,Timeless,40,azul_medio,azul,True
+noticia917_amostra1.jpg,917,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,-10,TypeMachine,40,branco,azul,False
+noticia144_amostra1.jpg,144,Viúva de Che Guevara não recebe pensão do Brasil; boato de 2014 ressurge nas redes | Aos Fatos,True,-10,Timeless,80,azul_ardosia,azul,False
+noticia659_amostra0.jpg,659,Checamos o vídeo de Doria sobre a Cracolândia - Agência Pública,False,-10,NixieOne,40,azul_ardosia,azul,False
+noticia1113_amostra2.jpg,1113,#Verificamos: Homem que abriu fogo em Catedral de Campinas não era filiado ao PT,True,-10,ModernSerif,60,branco,azul,False
+noticia524_amostra0.jpg,524,Rodrigo Maia usa dados sem contexto sobre educação - Agência Pública,False,-5,TypeMachine,40,azul_medio,azul,True
+noticia745_amostra1.jpg,745,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,-10,Timeless,40,azul_medio,azul,True
+noticia1224_amostra0.jpg,1224,"Fala de Flávio Bolsonaro sobre assassinato de ""filhos gays"" é falsa",True,-10,KGSorryNotSorry,60,azul_ardosia,azul,True
+noticia883_amostra2.jpg,883,#Verificamos:  falso que foto mostre pinos de crack e cocaína recolhidos em universidade federal,True,-10,KGLegoHouse,60,azul,azul_ardosia,True
+noticia74_amostra0.jpg,74,Damares não revogará Lei Maria da Penha nem disse que texto ‘é do diabo’ | Aos Fatos,True,-5,Timeless,80,preto,azul_ardosia,False
+noticia45_amostra2.jpg,45,Glenn Greenwald e David Miranda não foram acusados de atentar contra segurança do Reino Unido | Aos Fatos,True,-5,ModernSerif,60,preto,azul_ardosia,False
+noticia941_amostra2.jpg,941,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,-5,AppleGaramond,40,azul,azul_ardosia,False
+noticia784_amostra0.jpg,784,6 blefes e meias-verdades sobre o pré-sal - Agência Pública,False,-5,AppleGaramond,40,azul_escuro,azul_ardosia,False
+noticia820_amostra0.jpg,820,#Verificamos:  falso que governo Bolsonaro passou a permitir inspeção de bagagens em comitivas presidenciais,True,-10,NixieOne,60,preto,azul_ardosia,False
+noticia405_amostra0.jpg,405,Haddad erra histórico eleitoral de Paulo Maluf - Agência Pública,True,-5,AppleGaramond,40,preto,azul_ardosia,True
+noticia578_amostra2.jpg,578,"Afinal, Lula pode ser candidato - Agência Pública",False,-10,AppleGaramond,80,azul,azul_ardosia,True
+noticia1123_amostra0.jpg,1123,#Verificamos: Barras coloridas em embalagens de leite não indicam produtos estragados,True,-10,ModernSerif,40,preto,azul_ardosia,True
+noticia76_amostra0.jpg,76,Lula não recebeu visita de falso padre; foto mostra prisão realizada em 2007 | Aos Fatos,True,-5,AppleGaramond,60,azul,azul_ardosia,True
+noticia898_amostra2.jpg,898,#Verificamos:  falso que homem disfarçado de padre visitava Lula e foi preso,True,-10,ModernSerif,60,azul,azul_ardosia,True
+noticia915_amostra0.jpg,915,#Verificamos: São verdadeiras as frases de Bolsonaro sobre incêndios no Museu Nacional e na Catedral de Notre-Dame,False,-10,TypeMachine,80,azul,azul_ardosia,False
+noticia2_amostra0.jpg,2,Não é verdade que Benedita da Silva foi embaixadora do Brasil nos EUA | Aos Fatos,True,-10,NixieOne,80,azul,azul_ardosia,False
+noticia921_amostra1.jpg,921,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,-10,TypeMachine,80,azul_escuro,azul_ardosia,True
+noticia190_amostra0.jpg,190,OAB não emitiu inscrição para deputado sem passar pelo Exame de Ordem | Aos Fatos,True,-10,Timeless,40,azul_escuro,azul_ardosia,True
+noticia831_amostra1.jpg,831,#Verificamos:  falso que Lula tenha dito que nem a volta de Jesus Cristo iria impedi-lo de ser presidente,True,-10,TypeMachine,80,azul,azul_ardosia,False
+noticia662_amostra0.jpg,662,Corrente erra ao considerar ilegal gravação de Temer sem autorização de juiz - Agência Pública,True,-5,NixieOne,40,preto,azul_ardosia,False
+noticia358_amostra0.jpg,358,Site publica como nova pesquisa antiga sobre rejeição de Lula | Aos Fatos,False,-5,TypeMachine,40,azul_ardosia,azul_escuro,False
+noticia735_amostra1.jpg,735,Quase todos os crimes violentos têm relação com drogas - Agência Pública,True,-5,KGLegoHouse,40,azul_medio,azul_escuro,False
+noticia730_amostra2.jpg,730,Há países mais corruptos que o Brasil - Agência Pública,False,-5,AppleGaramond,80,branco,azul_escuro,False
+noticia568_amostra1.jpg,568,Concessão do Ibirapuera não vai destruir Viveiro Manequinho Lopes - Agência Pública,True,-5,Timeless,60,azul_ardosia,azul_escuro,False
+noticia527_amostra1.jpg,527,Rodrigo Maia usa dados sem contexto sobre educação - Agência Pública,False,-5,AppleGaramond,60,branco,azul_escuro,False
+noticia1121_amostra1.jpg,1121,#Verificamos:  falso que segurança do Carrefour acusado de matar cachorro foi agredido em Osasco,True,-10,ComicSansMS3,80,azul_ardosia,azul_escuro,False
+noticia1266_amostra1.jpg,1266,#Verificamos: cuidado com santinhos com números de urna trocados,True,-5,AppleGaramond,60,azul_medio,azul_escuro,True
+noticia535_amostra2.jpg,535,"Aldo Rebelo usa dados falsos sobre golpe de 64, Copa e Amazônia - Agência Pública",True,-5,AppleGaramond,80,azul_medio,azul_escuro,True
+noticia172_amostra2.jpg,172,Lula não estava bêbado nem urinou na calça em Davos; boato sobre foto de 2009 ressurge nas redes | Aos Fatos,True,-5,KGSorryNotSorry,40,branco,azul_escuro,True
+noticia13_amostra2.jpg,13,Revista Veja não publicou que Moro cobrava R$ 80 mil para arquivar processos | Aos Fatos,True,-5,KGLegoHouse,40,azul_ardosia,azul_escuro,True
+noticia250_amostra2.jpg,250,Datafolha não computou para Haddad voto declarado em Bolsonaro | Aos Fatos,True,-10,TypeMachine,80,azul_medio,azul_escuro,False
+noticia365_amostra0.jpg,365,É falso que senadora do PT defendeu aborto para evitar que bebês nasçam com sinusite e rinite | Aos Fatos,False,-5,NixieOne,80,branco,azul_escuro,False
+noticia1077_amostra2.jpg,1077,Açúcar não causa câncer; limão e óleo de coco não substituem químio,True,-10,KGLegoHouse,60,azul_medio,azul_escuro,True
+noticia1173_amostra1.jpg,1173,#Verificamos:  falso que Flávio Bolsonaro tenha dito que garçom morto no RJ assumiu risco,True,-5,KGSorryNotSorry,80,azul_medio,azul_escuro,False
+noticia868_amostra0.jpg,868,#Verificamos:  falso que aluno disparou arma em escola no Amazonas,True,-10,TypeMachine,60,azul_ardosia,azul_escuro,True
+noticia99_amostra1.jpg,99,"Vídeo e fotos mostram hortifruti alagado em Rio das Pedras, não Ceasa-RJ | Aos Fatos",True,-5,TypeMachine,80,azul_ardosia,azul_escuro,True
+noticia313_amostra0.jpg,313,Declaração de Cid Gomes é tirada de contexto e atribuída a Fernando Haddad | Aos Fatos,False,-5,ComicSansMS3,40,azul,azul_medio,True
+noticia772_amostra2.jpg,772,Checamos 12 argumentos pró e contra o impeachment - Agência Pública,False,-10,Timeless,40,azul,azul_medio,False
+noticia750_amostra2.jpg,750,Checamos a polêmica meta fiscal de Temer - Agência Pública,False,-5,Timeless,60,preto,azul_medio,False
+noticia572_amostra0.jpg,572,Correntes de WhatsApp espalham informações falsas sobre febre amarela - Agência Pública,True,-5,KGSorryNotSorry,60,azul_escuro,azul_medio,False
+noticia489_amostra2.jpg,489,"Ciro Gomes exagera dados sobre trabalho, impostos e segurança - Agência Pública",False,-5,KGLegoHouse,80,preto,azul_medio,True
+noticia1177_amostra1.jpg,1177,#VerificamosEnem:  verdade que Google sugeriu ajuste manual de celulares Android para o horário de verão,False,-5,ComicSansMS3,40,azul_escuro,azul_medio,True
+noticia1137_amostra1.jpg,1137,#Verificamos: Brasil não cedeu área costeira à China durante o governo Dilma Rousseff,True,-5,NixieOne,60,azul,azul_medio,False
+noticia491_amostra2.jpg,491,"Ciro Gomes exagera dados sobre trabalho, impostos e segurança - Agência Pública",False,-10,ComicSansMS3,60,azul,azul_medio,True
+noticia86_amostra2.jpg,86,Foto de engarrafamento na China viraliza como se fosse protesto na Alemanha | Aos Fatos,True,-10,KGSorryNotSorry,40,preto,azul_medio,False
+noticia32_amostra0.jpg,32,É falso que ACM morreu em acidente de helicóptero semanas após criticar Lula | Aos Fatos,True,-5,TypeMachine,60,azul,azul_medio,False
+noticia167_amostra1.jpg,167,É falso que primeira-dama pediu ao governo envio de veterinários para resgatar animais em Brumadinho | Aos Fatos,True,-5,AppleGaramond,80,azul,azul_medio,False
+noticia316_amostra0.jpg,316,"Vídeo mostra torcedores vendo jogo da Copa, e não ato pela saúde de Bolsonaro | Aos Fatos",True,-10,ComicSansMS3,80,azul_escuro,azul_medio,True
+noticia1078_amostra1.jpg,1078,Açúcar não causa câncer; limão e óleo de coco não substituem químio,True,-5,ModernSerif,40,preto,azul_medio,True
+noticia1190_amostra1.jpg,1190,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,False,-5,TypeMachine,40,azul_escuro,azul_medio,True
+noticia944_amostra1.jpg,944,#Verificamos:  falso que homem de vestido e barba em festa de gala seja marido do primeiro-ministro de Luxemburgo,True,-10,ComicSansMS3,40,azul_escuro,azul_medio,True
+noticia61_amostra2.jpg,61,Fotos de 2018 são atribuídas em posts à manifestação pró-Bolsonaro de domingo | Aos Fatos,True,-10,NixieOne,40,azul_escuro,azul_medio,True
+noticia1027_amostra1.jpg,1027,#Verificamos:  falso que bula confirme relação de vacina com autismo,True,-10,KGSorryNotSorry,40,preto,branco,False
+noticia606_amostra2.jpg,606,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,True,-5,TypeMachine,40,azul_escuro,branco,False
+noticia829_amostra0.jpg,829,#Verificamos:  falso que sargento pego com 39 kg de cocaína é filiado ao PT,True,-5,ComicSansMS3,40,preto,branco,True
+noticia487_amostra0.jpg,487,"Ciro Gomes exagera dados sobre trabalho, impostos e segurança - Agência Pública",False,-5,KGSorryNotSorry,80,azul,branco,False
+noticia475_amostra1.jpg,475,5 frases dos candidatos a presidente sobre economia - Agência Pública,True,-5,KGLegoHouse,80,azul,branco,False
+noticia434_amostra0.jpg,434,Checamos os 5 principais candidatos a vice-presidente - Agência Pública,True,-5,NixieOne,60,preto,branco,True
+noticia258_amostra1.jpg,258,É falso que Ciro Gomes declarou voto em Jair Bolsonaro | Aos Fatos,True,-5,TypeMachine,60,preto,branco,True
+noticia971_amostra2.jpg,971,"#Verificamos: Imagem de ossadas em vala clandestina não é do Brasil, e sim da Argentina",True,-10,AppleGaramond,40,preto,branco,True
+noticia163_amostra2.jpg,163,Vídeos de pessoas gritando ‘Fora Globo’ não foram gravados em Brumadinho | Aos Fatos,True,-10,NixieOne,40,azul,branco,False
+noticia7_amostra2.jpg,7,Zélia Cardoso não foi embaixadora do Brasil nos EUA | Aos Fatos,True,-10,Timeless,60,azul,branco,False
+noticia214_amostra0.jpg,214,PF não interceptou remessa de dólares de Cuba ao PT em caixas de medicamento | Aos Fatos,True,-5,AppleGaramond,60,azul,branco,False
+noticia343_amostra2.jpg,343,"Pesquisa que mostra Bolsonaro com 86,57% é enquete de Facebook sem rigor estatístico | Aos Fatos",True,-5,TypeMachine,60,azul,branco,False
+noticia857_amostra1.jpg,857,#Verificamos:  falso que Freixo recebe auxílio-moradia mesmo vivendo em imóvel funcional,False,-10,KGLegoHouse,60,preto,branco,True
+noticia356_amostra1.jpg,356,É falso que Polícia Federal descobriu ilha de R$ 4 milhões da família de Lula | Aos Fatos,False,-5,Timeless,80,azul_escuro,branco,False
+noticia1156_amostra0.jpg,1156,#Verificamos:  falso que todos os senadores do PT votaram pelo aumento do STF,True,-10,KGLegoHouse,60,azul_escuro,branco,True
+noticia549_amostra0.jpg,549,"Em artigo escrito da prisão, Lula distorce dados - Agência Pública",False,-10,Timeless,40,branco,preto,True
+noticia295_amostra0.jpg,295,Foto de Rodrigo Santoro com camisa de apoio a Bolsonaro é falsa | Aos Fatos,True,-5,AppleGaramond,40,azul_medio,preto,True
+noticia776_amostra1.jpg,776,Blefes e meias-verdades na festa do PMDB - Agência Pública,True,-10,Timeless,60,azul_medio,preto,False
+noticia1056_amostra2.jpg,1056,#Verificamos: Polícia Rodoviária Federal não prendeu terroristas por explodir barragem em Brumadinho,True,-5,ModernSerif,80,azul_medio,preto,False
+noticia18_amostra0.jpg,18,É falso que revista de bagagens adotada por Bolsonaro permitiu prisão de militar com cocaína | Aos Fatos,True,-10,TypeMachine,80,branco,preto,True
+noticia333_amostra0.jpg,333,Imagem que mostra pesquisa Ibope em que Haddad estaria em 1º lugar é falsa | Aos Fatos,False,-10,KGSorryNotSorry,60,branco,preto,False
+noticia542_amostra1.jpg,542,Manuela Dvila erra dados sobre segurança pública - Agência Pública,False,-5,NixieOne,60,azul_ardosia,preto,False
+noticia1007_amostra2.jpg,1007,#Verificamos:  falso que Honduras proíba cidadãos de terem armas,True,-10,ModernSerif,80,azul_ardosia,preto,True
+noticia126_amostra2.jpg,126,Suspeito de matar Marielle não morava em uma das casas de Bolsonaro | Aos Fatos,True,-10,ComicSansMS3,60,azul_medio,preto,True
+noticia599_amostra2.jpg,599,Exageros e imprecisões marcam discurso de Lula em caravana - Agência Pública,False,-5,Timeless,40,branco,preto,True
+noticia1221_amostra1.jpg,1221,falsa notícia de que PF apreendeu van com 152 urnas manipuladas,True,-5,ComicSansMS3,40,branco,preto,True
+noticia459_amostra0.jpg,459,Presidenciáveis erram ou omitem contexto sobre meio ambiente - Agência Pública,True,-10,Timeless,80,azul_ardosia,preto,True
+noticia1300_amostra2.jpg,1300,#Verificamos: é falso que OAB aprovará todos que fariam prova em 275,True,-10,KGLegoHouse,40,azul_medio,preto,True
+noticia966_amostra2.jpg,966,#Verificamos:  falso que vídeo mostra queda de avião na Etiópia,True,-10,TypeMachine,80,branco,preto,False
+noticia829_amostra1.jpg,829,#Verificamos:  falso que sargento pego com 39 kg de cocaína é filiado ao PT,True,0,Timeless,40,branco,azul,False
+noticia336_amostra2.jpg,336,UFRJ ainda não recebeu R$ 21 mi do BNDES para restaurar Museu Nacional; post distorce informação | Aos Fatos,True,0,ComicSansMS3,40,branco,azul,False
+noticia201_amostra1.jpg,201,"Homem em foto com Fidel Castro é o jornalista Ricardo Noblat, não o ministro Marco Aurélio | Aos Fatos",True,0,AppleGaramond,40,azul_medio,azul,False
+noticia833_amostra1.jpg,833,#Verificamos: Livro com cristais em foto não é 'Bíblia resgatada do fundo do mar',True,0,Timeless,80,branco,azul,False
+noticia112_amostra2.jpg,112,Não é verdade que procurador-geral americano disse que a Lava Jato atende aos EUA | Aos Fatos,True,0,AppleGaramond,40,branco,azul,False
+noticia1146_amostra2.jpg,1146,"#Verificamos:  falso que, em 2013, Hillary disse que Trump é honesto e não pode ser comprado",True,0,ModernSerif,60,azul_ardosia,azul,False
+noticia1090_amostra0.jpg,1090,Fotos de massacre contra índios que circulam no Facebook são antigas,True,0,KGLegoHouse,60,azul,azul_ardosia,True
+noticia738_amostra1.jpg,738,Tucano acerta ao alertar para desastre na queda do PIB - Agência Pública,False,0,AppleGaramond,60,azul_escuro,azul_ardosia,True
+noticia749_amostra2.jpg,749,Checamos a polêmica meta fiscal de Temer - Agência Pública,False,0,Timeless,40,preto,azul_ardosia,False
+noticia1306_amostra1.jpg,1306,#Verificamos: Família de assaltante morto em SP não pediu prisão de mãe-PM,True,0,AppleGaramond,80,preto,azul_ardosia,True
+noticia1019_amostra0.jpg,1019,#Verificamos: Jovem que defende traficantes em vídeo de humor não é filha de Maria do Rosário,True,0,ModernSerif,80,azul,azul_ardosia,False
+noticia1130_amostra1.jpg,1130,#Verificamos: Vídeo em que mãe usa filha para furtar bolsa não foi gravado no RJ,True,0,NixieOne,60,preto,azul_ardosia,True
+noticia90_amostra1.jpg,90,É falso que decreto de Bolsonaro extingue Exame da OAB | Aos Fatos,True,0,ComicSansMS3,60,azul_escuro,azul_ardosia,True
+noticia837_amostra1.jpg,837,#Verificamos:  falso que governador do Maranhão substituiu bandeira nacional pela do PCdoB,True,0,KGLegoHouse,60,azul_ardosia,azul_escuro,False
+noticia1065_amostra0.jpg,1065,#Verificamos:  falso que policial foi estuprada e morta por menores do RJ com 32 facadas,True,0,TypeMachine,60,azul_ardosia,azul_escuro,True
+noticia706_amostra0.jpg,706,"Afinal, quantos casos de abuso de autoridade foram registrados - Agência Pública",False,0,AppleGaramond,80,azul_ardosia,azul_escuro,True
+noticia1151_amostra1.jpg,1151,#Verificamos:  falso que políticos não pagam IR nem contribuem para previdência,True,0,KGSorryNotSorry,80,azul_medio,azul_escuro,False
+noticia624_amostra0.jpg,624,Ciro Gomes exagera dados ao criticar Previdência - Agência Pública,False,0,AppleGaramond,40,azul_ardosia,azul_escuro,True
+noticia973_amostra0.jpg,973,"#Verificamos:  falso que canibal comeu 23 entregadores de pizza, seis testemunhas de Jeová e dois carteiros nos últimos sete anos",True,0,Timeless,60,branco,azul_escuro,True
+noticia320_amostra1.jpg,320,Homem em foto com Gleisi Hoffmann não é o agressor de Bolsonaro | Aos Fatos,True,0,TypeMachine,40,branco,azul_escuro,True
+noticia5_amostra2.jpg,5,Reforma da Previdência não diminuiu abono salarial PIS/Pasep pela metade | Aos Fatos,True,0,Timeless,60,azul,azul_medio,True
+noticia76_amostra1.jpg,76,Lula não recebeu visita de falso padre; foto mostra prisão realizada em 2007 | Aos Fatos,True,0,NixieOne,60,azul,azul_medio,True
+noticia624_amostra1.jpg,624,Ciro Gomes exagera dados ao criticar Previdência - Agência Pública,False,0,Timeless,60,preto,azul_medio,True
+noticia338_amostra1.jpg,338,Não é verdade que marido de Marina Silva é 'um dos maiores desmatadores da Amazônia' | Aos Fatos,True,0,AppleGaramond,80,preto,azul_medio,False
+noticia766_amostra2.jpg,766,Checamos 12 argumentos pró e contra o impeachment - Agência Pública,True,0,KGLegoHouse,40,azul_escuro,azul_medio,True
+noticia1188_amostra1.jpg,1188,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,True,0,AppleGaramond,80,azul_escuro,azul_medio,True
+noticia514_amostra1.jpg,514,Vera Lúcia erra dados sobre grandes empresas no Brasil - Agência Pública,True,0,AppleGaramond,80,azul_escuro,azul_medio,False
+noticia635_amostra0.jpg,635,Checamos 8 frases da votação da denúncia contra Temer - Agência Pública,True,0,KGLegoHouse,60,azul,azul_medio,True
+noticia977_amostra1.jpg,977,#Verificamos:  falso que Rodrigo Maia não pode presidir a Câmara porque nasceu no Chile,False,0,NixieOne,60,azul_escuro,azul_medio,True
+noticia1126_amostra2.jpg,1126,#Verificamos:  falsa 'notícia' de que Bolsonaro renunciou ao mandato,True,0,ComicSansMS3,80,azul_escuro,branco,True
+noticia784_amostra1.jpg,784,6 blefes e meias-verdades sobre o pré-sal - Agência Pública,False,0,Timeless,80,azul_escuro,branco,True
+noticia793_amostra0.jpg,793,#Verificamos:  antigo vídeo que mostra descoberta de petróleo no Mato Grosso,True,0,Timeless,40,azul,branco,True
+noticia1184_amostra0.jpg,1184,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,False,0,TypeMachine,80,azul,branco,False
+noticia906_amostra1.jpg,906,#Verificamos:  falsa a capa da revista Charlie Hebdo que satiriza Lula e o STF,True,0,NixieOne,80,preto,branco,False
+noticia1158_amostra2.jpg,1158,#Verificamos:  verdade que Bolsonaro quis impedir familiares de médicos estrangeiros de trabalhar no Brasil,False,0,ComicSansMS3,60,azul_escuro,branco,True
+noticia155_amostra1.jpg,155,OAB não ameaçou expulsar quem advogar de graça para famílias de vítimas de Brumadinho | Aos Fatos,True,0,KGLegoHouse,60,preto,branco,True
+noticia662_amostra2.jpg,662,Corrente erra ao considerar ilegal gravação de Temer sem autorização de juiz - Agência Pública,True,0,TypeMachine,40,azul_medio,preto,False
+noticia580_amostra2.jpg,580,Checamos quatro frases sobre os riscos do aborto - Agência Pública,True,0,TypeMachine,60,branco,preto,False
+noticia571_amostra1.jpg,571,udio de WhatsApp sobre déficit da Previdência é verdadeiro - Agência Pública,False,0,ModernSerif,40,azul_ardosia,preto,False
+noticia893_amostra0.jpg,893,#Verificamos: Brasil não aprovou lei que permite atirar em quem invadir sua propriedade,True,0,ModernSerif,80,azul_ardosia,preto,True
+noticia178_amostra0.jpg,178,Capa da revista Charlie Hebdo com Gleisi Hoffmann é montagem | Aos Fatos,True,0,KGLegoHouse,60,azul_medio,preto,False
+noticia427_amostra2.jpg,427,Haddad exagera crescimento de verbas do Ministério da Educação - Agência Pública,False,0,KGSorryNotSorry,40,azul_ardosia,preto,True
+noticia1039_amostra1.jpg,1039,#Verificamos: Vídeo de mulher jogando lixo na rua não foi gravado durante a chuva no RJ,True,5,KGSorryNotSorry,60,azul_medio,azul,True
+noticia906_amostra2.jpg,906,#Verificamos:  falsa a capa da revista Charlie Hebdo que satiriza Lula e o STF,True,15,NixieOne,60,azul_medio,azul,True
+noticia994_amostra2.jpg,994,#Verificamos:  falso que Flávio Bolsonaro tenha proposto legalização do porte de armas,True,15,NixieOne,40,azul_ardosia,azul,True
+noticia416_amostra2.jpg,416,Checamos os economistas dos 5 principais candidatos - Agência Pública,False,10,KGLegoHouse,80,azul_medio,azul,True
+noticia745_amostra0.jpg,745,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,10,ComicSansMS3,80,azul_medio,azul,True
+noticia260_amostra0.jpg,260,Haddad não disse que Bolsonaro faltou a debate porque 'fede'; justificativa é de aliado do deputado | Aos Fatos,False,15,NixieOne,80,branco,azul,False
+noticia1257_amostra2.jpg,1257,#Verificamos: textos e imagens sobre a crise migratória em Roraima misturam dados certos e errados,True,5,NixieOne,80,azul_ardosia,azul,False
+noticia395_amostra0.jpg,395,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,False,5,Timeless,80,azul_medio,azul,False
+noticia806_amostra1.jpg,806,#Verificamos: Valor do abono do PIS não caiu pela metade com a reforma da previdência,True,15,Timeless,80,azul_ardosia,azul,True
+noticia1170_amostra1.jpg,1170,Notícia falsa sobre dipirona da Venezuela com vírus perigosíssimo volta a circular,True,15,AppleGaramond,40,azul_medio,azul,False
+noticia202_amostra0.jpg,202,Posts distorcem pesquisa CNI/Ibope para sugerir que houve fraude nas eleições | Aos Fatos,False,5,ComicSansMS3,80,branco,azul,True
+noticia678_amostra0.jpg,678,Checamos 8 frases de Jair Bolsonaro - Agência Pública,False,10,TypeMachine,60,azul_ardosia,azul,True
+noticia178_amostra2.jpg,178,Capa da revista Charlie Hebdo com Gleisi Hoffmann é montagem | Aos Fatos,True,5,KGSorryNotSorry,80,azul_medio,azul,False
+noticia476_amostra0.jpg,476,5 frases dos candidatos a presidente sobre economia - Agência Pública,False,10,AppleGaramond,40,branco,azul,True
+noticia238_amostra1.jpg,238,"Pabllo Vittar, Jean Wyllys e Gilmar Mendes nunca prometeram parar de trabalhar caso Bolsonaro fosse eleito | Aos Fatos",True,5,KGSorryNotSorry,60,azul_medio,azul,True
+noticia261_amostra2.jpg,261,Imagem distorce promessas de Bolsonaro sobre creches | Aos Fatos,False,10,NixieOne,80,azul_medio,azul,False
+noticia1003_amostra0.jpg,1003,#Verificamos:  falsa troca de tuítes entre Bolsonaro e Guaidó sobre se autoproclamar presidente,True,5,KGSorryNotSorry,60,azul_ardosia,azul,False
+noticia846_amostra1.jpg,846,#Verificamos:  falso que Glenn Greenwald ligou 17 vezes para Adélio Bispo no dia do atentado,True,15,KGSorryNotSorry,60,azul_ardosia,azul,False
+noticia1222_amostra1.jpg,1222,#Verificamos: Frase atribuída a Manuela foi dita por John Lennon em 1966,True,5,KGSorryNotSorry,60,azul_medio,azul,False
+noticia188_amostra1.jpg,188,Sites distorcem ao dizer que Papa enviou bênção apostólica para Bolsonaro | Aos Fatos,False,10,TypeMachine,40,azul_medio,azul,False
+noticia625_amostra2.jpg,625,Representação feminina não é alta em todos os países parlamentaristas - Agência Pública,True,15,AppleGaramond,80,azul_medio,azul,False
+noticia192_amostra0.jpg,192,Currículo de professora universitária do Amazonas é atribuído à mulher do vice-presidente Mourão | Aos Fatos,True,10,NixieOne,80,branco,azul,True
+noticia132_amostra2.jpg,132,Homem que representou diabo no desfile da Gaviões não morreu em acidente | Aos Fatos,True,5,ComicSansMS3,40,azul_ardosia,azul,True
+noticia96_amostra2.jpg,96,"Vídeo mostra torcida do Bahia em 2018, não manifestação 'Lula livre' | Aos Fatos",True,10,AppleGaramond,80,azul_medio,azul,False
+noticia270_amostra2.jpg,270,Homem preso com drogas no Ceará não usava camiseta de apoio a Lula | Aos Fatos,True,10,Timeless,80,azul_medio,azul,False
+noticia1067_amostra1.jpg,1067,#Verificamos: PF não apreendeu carga de maconha em avião de liderança do MST,True,10,KGLegoHouse,80,preto,azul_ardosia,False
+noticia378_amostra0.jpg,378,Haddad exagera e Bolsonaro erra em frases sobre educação - Agência Pública,True,10,Timeless,80,azul_escuro,azul_ardosia,False
+noticia1219_amostra0.jpg,1219,#Verificamos: general Mourão não propôs confisco da poupança,True,10,AppleGaramond,40,azul,azul_ardosia,True
+noticia165_amostra1.jpg,165,TRF-4 não tem ação contra a Vale pelo desastre de Mariana; comparação em posts é falsa | Aos Fatos,True,15,Timeless,60,azul_escuro,azul_ardosia,False
+noticia900_amostra1.jpg,900,#Verificamos:  de 2009 foto que mostra 'manifestação pacífica' em apoio a Maduro,True,10,KGSorryNotSorry,60,preto,azul_ardosia,True
+noticia101_amostra1.jpg,101,É falso que políticos podem se aposentar após oito anos de contribuição | Aos Fatos,True,10,KGSorryNotSorry,60,preto,azul_ardosia,False
+noticia645_amostra1.jpg,645,Corrente exagera ao comparar remunerações de professores e políticos - Agência Pública,False,15,ModernSerif,40,azul,azul_ardosia,True
+noticia228_amostra0.jpg,228,Advogado que apoiou Haddad não defende autor de ataque a Bolsonaro | Aos Fatos,True,5,ComicSansMS3,80,azul_escuro,azul_ardosia,False
+noticia688_amostra2.jpg,688,Lei impede punições diferentes a estupro de vulnerável - Agência Pública,False,10,ComicSansMS3,60,azul,azul_ardosia,True
+noticia81_amostra1.jpg,81,Não é verdade que reitores da UFRJ desviaram R$ 500 milhões em verbas | Aos Fatos,True,5,NixieOne,80,azul,azul_ardosia,True
+noticia208_amostra1.jpg,208,Lewandowski não era do Movimento Revolucionário 8 de Outubro na ditadura | Aos Fatos,True,15,KGSorryNotSorry,60,azul,azul_ardosia,True
+noticia865_amostra2.jpg,865,#Verificamos: Foto de homem nu contra o presidente é de estudante que hostilizava feministas em 2013,True,10,ComicSansMS3,80,azul_escuro,azul_ardosia,False
+noticia1246_amostra2.jpg,1246,#Verificamos: Vídeo antigo não mostra venezuelanos em busca de comida,True,5,AppleGaramond,40,azul,azul_ardosia,False
+noticia555_amostra1.jpg,555,Flávio Rocha cita dados falsos sobre segurança pública - Agência Pública,True,10,KGLegoHouse,60,preto,azul_ardosia,False
+noticia1175_amostra1.jpg,1175,#VerificamosENEM: Enem não foi cancelado nas regiões Norte e Nordeste,True,15,ModernSerif,60,azul,azul_ardosia,True
+noticia543_amostra1.jpg,543,"Em artigo escrito da prisão, Lula distorce dados - Agência Pública",False,5,ComicSansMS3,40,azul_escuro,azul_ardosia,False
+noticia160_amostra0.jpg,160,"Homem em foto com Jair e Flávio Bolsonaro é ator de 'Tropa de Elite', não miliciano foragido | Aos Fatos",True,15,TypeMachine,60,azul,azul_ardosia,True
+noticia571_amostra0.jpg,571,udio de WhatsApp sobre déficit da Previdência é verdadeiro - Agência Pública,False,5,AppleGaramond,40,azul_escuro,azul_ardosia,False
+noticia1061_amostra1.jpg,1061,#Verificamos:  falso que Paulo Guedes disse que filho de pobre tem tara por faculdade,True,15,KGLegoHouse,40,azul_escuro,azul_ardosia,False
+noticia227_amostra2.jpg,227,Vídeo viral de médica reúne várias informações falsas sobre Mais Médicos | Aos Fatos,True,15,KGLegoHouse,40,preto,azul_ardosia,False
+noticia225_amostra1.jpg,225,Cubanos não têm privilégio no edital do Mais Médicos; texto no WhatsApp é enganoso | Aos Fatos,True,10,AppleGaramond,60,azul_escuro,azul_ardosia,False
+noticia910_amostra0.jpg,910,#Verificamos:  falso que Bolsonaro tenha decretado o fim da obrigatoriedade do exame da OAB,True,5,KGSorryNotSorry,80,azul_escuro,azul_ardosia,True
+noticia264_amostra0.jpg,264,"Foto aérea mostra protesto 'Fora Dilma' em 2016, e não ato pró-Bolsonaro | Aos Fatos",True,15,ModernSerif,80,azul,azul_ardosia,False
+noticia1130_amostra0.jpg,1130,#Verificamos: Vídeo em que mãe usa filha para furtar bolsa não foi gravado no RJ,True,5,ComicSansMS3,40,branco,azul_escuro,True
+noticia986_amostra1.jpg,986,#Verificamos:  falsa imagem que mostra Trump e Bolsonaro em outdoor digital,True,10,KGLegoHouse,80,azul_ardosia,azul_escuro,True
+noticia1106_amostra0.jpg,1106,#Verificamos: Jean Wyllys não convidou 'dezenas de ativistas para ocuparem galeria na posse de Bolsonaro',True,10,NixieOne,80,branco,azul_escuro,False
+noticia454_amostra0.jpg,454,lvaro Dias acerta ao falar sobre queda dos investimentos - Agência Pública,False,15,TypeMachine,80,azul_medio,azul_escuro,True
+noticia828_amostra0.jpg,828,#Verificamos:  montagem foto de Freixo com cartaz dizendo que único objetivo da esquerda é derrubar o governo Bolsonaro,True,5,ModernSerif,60,branco,azul_escuro,True
+noticia254_amostra0.jpg,254,"OEA não fez reunião secreta com PT, não é comandada por venezuelanos nem fiscalizará eleições | Aos Fatos",False,10,ComicSansMS3,60,azul_medio,azul_escuro,True
+noticia1281_amostra1.jpg,1281,#Verificamos: é falso que pedófilos tentam entrar em grupo LGBT e têm bandeira própria,True,15,Timeless,40,azul_medio,azul_escuro,True
+noticia435_amostra2.jpg,435,Checamos os 5 principais candidatos a vice-presidente - Agência Pública,True,10,Timeless,80,branco,azul_escuro,True
+noticia875_amostra0.jpg,875,#Verificamos:  falso que filho de motorista de Marielle não receberá pensão após a morte do pai,True,5,TypeMachine,60,azul_ardosia,azul_escuro,False
+noticia1210_amostra0.jpg,1210,#Verificamos:  falso que Roberto Carlos declarou apoio público a Bolsonaro,True,10,ComicSansMS3,40,azul_ardosia,azul_escuro,False
+noticia149_amostra0.jpg,149,Foto antiga de prédio pichado circula nas redes como se mostrasse a USP | Aos Fatos,True,15,Timeless,80,azul_medio,azul_escuro,True
+noticia748_amostra2.jpg,748,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,5,KGSorryNotSorry,60,azul_medio,azul_escuro,True
+noticia122_amostra1.jpg,122,"É falso que Lula e Dilma nunca se hospedaram na Blair House, nos EUA | Aos Fatos",True,5,KGSorryNotSorry,40,azul_medio,azul_escuro,True
+noticia537_amostra1.jpg,537,Imagem sobre trajetória de Pedro Parente faz acusações falsas - Agência Pública,True,15,NixieOne,80,azul_ardosia,azul_escuro,False
+noticia193_amostra0.jpg,193,PT  não convocou 'posse simbólica' de Lula nem cancelou evento por falta de público | Aos Fatos,True,15,KGSorryNotSorry,80,branco,azul_escuro,False
+noticia263_amostra0.jpg,263,Site engana ao afirmar que Bolsonaro é investigado por 'dinheiro sujo' na campanha | Aos Fatos,True,5,Timeless,80,branco,azul_escuro,True
+noticia1112_amostra1.jpg,1112,#Verificamos:  falsa capa da Veja em que Bolsonaro confessa participação em esquema revelado pelo Coaf,True,5,ModernSerif,80,branco,azul_escuro,False
+noticia900_amostra0.jpg,900,#Verificamos:  de 2009 foto que mostra 'manifestação pacífica' em apoio a Maduro,True,15,AppleGaramond,60,azul_ardosia,azul_escuro,False
+noticia1254_amostra2.jpg,1254,#Verificamos: textos e imagens sobre a crise migratória em Roraima misturam dados certos e errados,False,5,NixieOne,40,azul_ardosia,azul_escuro,True
+noticia123_amostra1.jpg,123,"Padre Fábio de Melo não escreveu que ‘armas não matam, o que mata é a ausência de amor’ | Aos Fatos",True,15,NixieOne,40,branco,azul_escuro,False
+noticia652_amostra0.jpg,652,Imprecisões cercam argumentos a favor da reforma trabalhista - Agência Pública,False,5,TypeMachine,40,azul_ardosia,azul_escuro,True
+noticia131_amostra1.jpg,131,Lula não vetou distribuição de vacina contra meningite; sites distorcem informações | Aos Fatos,False,15,KGSorryNotSorry,40,branco,azul_escuro,True
+noticia107_amostra0.jpg,107,É falso que Israel doou ao Brasil 15 helicópteros; vídeo mostra aeronave turca | Aos Fatos,True,15,NixieOne,60,azul_medio,azul_escuro,False
+noticia66_amostra2.jpg,66,É falso que filho de motorista de Marielle não tem direito a pensão | Aos Fatos,True,15,KGLegoHouse,60,branco,azul_escuro,True
+noticia266_amostra0.jpg,266,MEC não distribuiu 'kit satânico' para crianças; corrente no WhatsApp espalha boato de 2013 | Aos Fatos,True,10,ComicSansMS3,60,branco,azul_escuro,False
+noticia659_amostra1.jpg,659,Checamos o vídeo de Doria sobre a Cracolândia - Agência Pública,False,15,ComicSansMS3,40,azul_escuro,azul_medio,False
+noticia1275_amostra1.jpg,1275,Agência Lupa - #Verificamos: Marco Antônio Cabral não tirou sobrenome do pai,True,5,NixieOne,80,azul,azul_medio,True
+noticia257_amostra0.jpg,257,É falso que empresa contratada pelo TSE tem ligação com o PT | Aos Fatos,True,10,TypeMachine,60,preto,azul_medio,False
+noticia182_amostra2.jpg,182,Governador da Bahia não disse que é o ‘Presidente da República do Nordeste do Brasil’ | Aos Fatos,True,10,TypeMachine,80,azul,azul_medio,False
+noticia461_amostra1.jpg,461,Presidenciáveis erram ou omitem contexto sobre meio ambiente - Agência Pública,False,10,NixieOne,60,preto,azul_medio,True
+noticia1110_amostra1.jpg,1110,#Verificamos: Não existe um príncipe saudita chamado Kahtani e casado com uma menina de 6 anos,True,5,ModernSerif,80,preto,azul_medio,True
+noticia1173_amostra2.jpg,1173,#Verificamos:  falso que Flávio Bolsonaro tenha dito que garçom morto no RJ assumiu risco,True,10,AppleGaramond,40,azul,azul_medio,False
+noticia1014_amostra0.jpg,1014,#Verificamos: Tem mais de 4 anos foto de caças da Venezuela que teriam sobrevoado fronteira,True,15,ComicSansMS3,60,azul_escuro,azul_medio,False
+noticia789_amostra2.jpg,789,#Verificamos:  falso que Aloysio Nunes e Zélia foram embaixadores em Washington,True,10,ComicSansMS3,40,azul_escuro,azul_medio,True
+noticia156_amostra0.jpg,156,Morte de bombeiro durante resgate em Brumadinho é notícia falsa | Aos Fatos,True,10,KGSorryNotSorry,80,azul,azul_medio,True
+noticia105_amostra0.jpg,105,José Guimarães não preside comissão anticorrupção nem escondeu dólares na cueca | Aos Fatos,True,5,KGLegoHouse,60,azul_escuro,azul_medio,True
+noticia526_amostra0.jpg,526,Rodrigo Maia usa dados sem contexto sobre educação - Agência Pública,False,10,TypeMachine,60,preto,azul_medio,True
+noticia1192_amostra0.jpg,1192,#Verificamos:  falso que Sergio Moro condenou Alberto Fraga,True,5,AppleGaramond,80,azul_escuro,azul_medio,True
+noticia731_amostra2.jpg,731,Dilma e Lula elevaram os investimentos em educação - Agência Pública,False,15,Timeless,80,azul,azul_medio,True
+noticia699_amostra1.jpg,699,Erro de Moraes: diferença entre homens e mulheres continua grande na magistratura - Agência Pública,True,5,AppleGaramond,40,azul_escuro,azul_medio,True
+noticia371_amostra2.jpg,371,"Em economia, Bolsonaro cita dados falsos e Haddad subestima e acerta - Agência Pública",True,5,TypeMachine,40,azul,azul_medio,False
+noticia1049_amostra0.jpg,1049,#Verificamos:  falsa imagem que mostra Rodrigo Santoro segurando papel escrito Fora Bolsonaro,True,15,AppleGaramond,80,azul,azul_medio,False
+noticia1221_amostra0.jpg,1221,falsa notícia de que PF apreendeu van com 152 urnas manipuladas,True,5,AppleGaramond,60,azul_escuro,azul_medio,False
+noticia889_amostra1.jpg,889,#Verificamos:  falso que Haddad disse que Maduro é um exemplo e inspiração,True,5,ModernSerif,40,azul_escuro,azul_medio,True
+noticia894_amostra1.jpg,894,#Verificamos: Gleisi não disse que Senna era um corredor de carro e nada mais,True,15,ComicSansMS3,80,azul,azul_medio,False
+noticia857_amostra0.jpg,857,#Verificamos:  falso que Freixo recebe auxílio-moradia mesmo vivendo em imóvel funcional,False,10,ModernSerif,60,preto,azul_medio,True
+noticia1259_amostra1.jpg,1259,#Verificamos: textos e imagens sobre a crise migratória em Roraima misturam dados certos e errados,False,10,AppleGaramond,80,azul,azul_medio,False
+noticia1072_amostra0.jpg,1072,falsa capa do Charlie Hebdo que satiriza Gleisi Hoffmann e o PT,True,10,AppleGaramond,60,azul,branco,True
+noticia412_amostra2.jpg,412,Checamos os economistas dos 5 principais candidatos - Agência Pública,False,10,ModernSerif,80,azul_escuro,branco,True
+noticia1143_amostra2.jpg,1143,#Verificamos:  falso que 40 mil pessoas recebem 'auxílio-pesca' em Brasília,True,5,AppleGaramond,80,azul_escuro,branco,True
+noticia1299_amostra2.jpg,1299,#Verificamos: Moro não mandou carta pública para o povo brasileiro,True,5,ComicSansMS3,40,azul,branco,True
+noticia782_amostra1.jpg,782,6 blefes e meias-verdades sobre o pré-sal - Agência Pública,False,15,KGSorryNotSorry,60,preto,branco,False
+noticia281_amostra1.jpg,281,Haddad não prometeu fazer Lula presidente após passar para o segundo turno | Aos Fatos,True,10,AppleGaramond,40,preto,branco,True
+noticia813_amostra2.jpg,813,#Verificamos: Glauber Braga não aparece recebendo dinheiro em vídeo publicado no Facebook,True,5,Timeless,80,azul_escuro,branco,True
+noticia826_amostra0.jpg,826,#Verificamos:  montagem foto que mostra Eduardo Bolsonaro ao lado de sargento preso por transportar cocaína,True,15,ModernSerif,40,azul_escuro,branco,False
+noticia810_amostra2.jpg,810,"#Verificamos: Mãe de Glauber Braga foi absolvida, e não condenada, em processo por corrupção",True,5,Timeless,60,preto,branco,False
+noticia1183_amostra2.jpg,1183,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,False,5,TypeMachine,80,azul_escuro,branco,False
+noticia168_amostra0.jpg,168,PRF não prendeu cubano e venezuelano por suspeita de terrorismo em Brumadinho | Aos Fatos,True,10,Timeless,60,azul,branco,True
+noticia496_amostra0.jpg,496,"Alckmin acerta evolução do PIB, mas usa dado falso sobre impostos - Agência Pública",True,5,Timeless,80,azul,branco,False
+noticia138_amostra1.jpg,138,Damares não cancelou indenizações de anistiados políticos | Aos Fatos,True,5,ModernSerif,80,azul,branco,True
+noticia598_amostra1.jpg,598,Exageros e imprecisões marcam discurso de Lula em caravana - Agência Pública,False,10,KGSorryNotSorry,60,preto,branco,False
+noticia204_amostra2.jpg,204,Cesare Battisti não recebe pensão concedida pela Comissão da Verdade | Aos Fatos,True,10,AppleGaramond,40,azul,branco,True
+noticia283_amostra1.jpg,283,Boletim de urna em que votação de Haddad é maior do que o total de eleitores é falso | Aos Fatos,True,10,ComicSansMS3,60,preto,branco,True
+noticia1029_amostra1.jpg,1029,falso que ação sobre R$ 51 milhões de Geddel tenha sido arquivada,True,10,ModernSerif,80,preto,branco,False
+noticia920_amostra0.jpg,920,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",True,15,TypeMachine,80,azul_escuro,branco,False
+noticia798_amostra0.jpg,798,#Verificamos: sete boatos e dois fatos sobre a reforma da previdência em redes sociais,False,5,KGLegoHouse,40,preto,branco,True
+noticia560_amostra2.jpg,560,Os exageros e imprecisões nas falas de lvaro Dias - Agência Pública,True,15,ComicSansMS3,60,azul,branco,False
+noticia1263_amostra0.jpg,1263,#Verificamos: Suzane von Richthofen não é candidata a deputada federal,True,15,ModernSerif,40,azul,branco,True
+noticia150_amostra0.jpg,150,Não é verdade que governo paga ‘Bolsa Ditadura’ a 20 mil anistiados políticos | Aos Fatos,True,10,NixieOne,40,azul,branco,True
+noticia123_amostra2.jpg,123,"Padre Fábio de Melo não escreveu que ‘armas não matam, o que mata é a ausência de amor’ | Aos Fatos",True,15,ComicSansMS3,40,azul_escuro,branco,False
+noticia97_amostra1.jpg,97,Maria do Rosário não disse que assaltantes foram mortos sem ‘chance de revidar’ | Aos Fatos,True,5,KGLegoHouse,40,azul_escuro,branco,True
+noticia613_amostra2.jpg,613,Alimento para pobres elogiado por Doria não é completo em nutrientes - Agência Pública,True,5,ComicSansMS3,80,azul_ardosia,preto,False
+noticia1262_amostra1.jpg,1262,#Verificamos: França não aprovou lei da pedofilia,True,15,KGLegoHouse,40,branco,preto,True
+noticia219_amostra1.jpg,219,Notas antigas de US$ 100 não deixarão de ser aceitas; cédulas valem por tempo indeterminado | Aos Fatos,True,15,Timeless,80,azul_ardosia,preto,False
+noticia126_amostra1.jpg,126,Suspeito de matar Marielle não morava em uma das casas de Bolsonaro | Aos Fatos,True,5,AppleGaramond,80,azul_medio,preto,True
+noticia370_amostra2.jpg,370,Vídeo falso diz que eleições de 2014 foram fraudadas - Agência Pública,True,15,KGSorryNotSorry,80,azul_ardosia,preto,True
+noticia1048_amostra2.jpg,1048,falso perfil de Damares que discutiu com militante no Twitter,True,15,Timeless,60,azul_medio,preto,True
+noticia1151_amostra2.jpg,1151,#Verificamos:  falso que políticos não pagam IR nem contribuem para previdência,True,10,Timeless,40,branco,preto,False
+noticia994_amostra1.jpg,994,#Verificamos:  falso que Flávio Bolsonaro tenha proposto legalização do porte de armas,True,10,AppleGaramond,80,azul_medio,preto,False
+noticia755_amostra0.jpg,755,3 frases que mostram o poder de Cunha - Agência Pública,True,10,AppleGaramond,80,azul_ardosia,preto,True
+noticia120_amostra0.jpg,120,Nem Dilma nem Michelle Bolsonaro disseram que a lua é mais importante que o sol | Aos Fatos,True,10,TypeMachine,80,branco,preto,False
+noticia71_amostra2.jpg,71,Meme que critica manifestações pela Educação usa fotos de protestos antigos | Aos Fatos,True,10,NixieOne,60,branco,preto,False
+noticia470_amostra2.jpg,470,Erros e acertos dos candidatos em 5 frases sobre saúde - Agência Pública,False,5,KGLegoHouse,40,branco,preto,True
+noticia1165_amostra1.jpg,1165,#Verificamos: PT acionou CNJ para impedir posse de Moro no ministério,False,15,TypeMachine,40,azul_medio,preto,False
+noticia720_amostra0.jpg,720,Nenhum país adotou teto de gastos como o da PEC 241 - Agência Pública,False,10,TypeMachine,40,branco,preto,True
+noticia680_amostra0.jpg,680,Checamos 8 frases de Jair Bolsonaro - Agência Pública,False,15,ModernSerif,80,branco,preto,True
+noticia277_amostra0.jpg,277,"Foto que mostra pichações racistas na Uerj é, na verdade, de 2010 | Aos Fatos",True,10,Timeless,80,azul_ardosia,preto,True
+noticia1022_amostra2.jpg,1022,falso que Haddad e Manuela foram vaiados em fábrica da Ford,True,5,AppleGaramond,80,azul_medio,preto,False
+noticia1197_amostra2.jpg,1197,#Verificamos:  falso que OEA manteve reuniões estranhas ou secretas com PT,True,5,NixieOne,40,branco,preto,True
+noticia905_amostra1.jpg,905,"#Verificamos: Casas que aparecem em publicação não são de Lula, Dilma e Gleisi",True,10,ComicSansMS3,60,azul_ardosia,preto,False
+noticia916_amostra0.jpg,916,#Verificamos: São verdadeiras as frases de Bolsonaro sobre incêndios no Museu Nacional e na Catedral de Notre-Dame,False,5,TypeMachine,40,branco,preto,True
+noticia876_amostra2.jpg,876,#Verificamos: Charge que mostra Bolsonaro como protetor da nação não foi publicada na revista Time,True,5,NixieOne,60,azul_medio,preto,True
+noticia1211_amostra2.jpg,1211,#Verificamos: Foto de atores em van é antiga e não tem relação com Eleição 2018,True,10,Timeless,60,azul_ardosia,preto,True
+noticia1261_amostra0.jpg,1261,#Verificamos: textos e imagens sobre a crise migratória em Roraima misturam dados certos e errados,False,-30,TypeMachine,60,azul_ardosia,azul,False
+noticia381_amostra1.jpg,381,Bolsonaro e Haddad erram dados sobre segurança pública - Agência Pública,False,-25,ModernSerif,80,branco,azul,False
+noticia54_amostra0.jpg,54,Fotos de erros em cartazes de manifestantes pró-governo são montagens | Aos Fatos,True,-25,ModernSerif,60,azul_ardosia,azul,False
+noticia1118_amostra1.jpg,1118,#Verificamos:  falso que 180 perderão emprego com mudanças no Coaf,True,-30,Timeless,40,azul_ardosia,azul,True
+noticia87_amostra0.jpg,87,É falso que Dilma e Pablo Escobar aparecem em foto com Cristina e Néstor Kirchner | Aos Fatos,True,-20,Timeless,80,azul_ardosia,azul,True
+noticia1147_amostra1.jpg,1147,#Verificamos:  falsa informação de que Moro recebe salário sem trabalhar da UFPR,True,-30,KGSorryNotSorry,80,azul_medio,azul,False
+noticia166_amostra1.jpg,166,Decreto de Dilma não impediu punição de empresas por desastres em barragens | Aos Fatos,True,-30,Timeless,80,azul_ardosia,azul,True
+noticia1126_amostra1.jpg,1126,#Verificamos:  falsa 'notícia' de que Bolsonaro renunciou ao mandato,True,-15,TypeMachine,60,branco,azul,False
+noticia906_amostra0.jpg,906,#Verificamos:  falsa a capa da revista Charlie Hebdo que satiriza Lula e o STF,True,-15,KGSorryNotSorry,40,azul_ardosia,azul,False
+noticia774_amostra0.jpg,774,Checamos 12 argumentos pró e contra o impeachment - Agência Pública,False,-20,KGSorryNotSorry,40,azul_medio,azul,False
+noticia1277_amostra1.jpg,1277,#Verificamos: MST não promete guerra civil se Lula continuar preso,True,-15,NixieOne,60,branco,azul,False
+noticia103_amostra1.jpg,103,Jovem seminu em foto da Parada LGBTQ de Atenas não é o deputado Zeca Dirceu | Aos Fatos,True,-25,TypeMachine,80,azul_medio,azul,True
+noticia583_amostra1.jpg,583,Marina Silva usa dados falsos e imprecisos em discurso - Agência Pública,True,-15,Timeless,60,azul_ardosia,azul,True
+noticia1023_amostra1.jpg,1023,falso que Dilma tenha proposto idade mínima de 95 anos para a aposentadoria,True,-30,ComicSansMS3,80,branco,azul,True
+noticia1292_amostra1.jpg,1292,#Verificamos: Bolsonaro não convidou Frota para ser ministro da Cultura,True,-30,TypeMachine,80,branco,azul,True
+noticia819_amostra1.jpg,819,#Verificamos:  falso tuíte de Moro afirmando que 'crime é impossível acabar porque a mente veio do macaco',True,-25,ComicSansMS3,60,branco,azul,True
+noticia862_amostra2.jpg,862,#Verificamos:  falso que cantor Agnaldo Timóteo tenha morrido,True,-25,KGSorryNotSorry,40,branco,azul,False
+noticia206_amostra0.jpg,206,Atirador de Campinas não era filiado ao PT | Aos Fatos,True,-25,TypeMachine,80,azul_ardosia,azul,True
+noticia1301_amostra1.jpg,1301,#Verificamos: não há pesquisa que aponta que 94% da sociedade brasileira quer intervenção militar,True,-15,ComicSansMS3,80,azul_ardosia,azul,False
+noticia1085_amostra1.jpg,1085,#Verificamos:  falso que 60 chefes do crime organizado do CE foram transferidos para presídio federal,True,-25,Timeless,80,azul_ardosia,azul,True
+noticia611_amostra2.jpg,611,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,False,-20,AppleGaramond,80,azul_ardosia,azul,True
+noticia942_amostra0.jpg,942,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",True,-20,AppleGaramond,60,azul_medio,azul,False
+noticia1182_amostra2.jpg,1182,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,True,-25,KGLegoHouse,40,azul_ardosia,azul,False
+noticia1052_amostra2.jpg,1052,#Verificamos:  falso vídeo de soldado israelense resgatando bebê em Brumadinho,True,-30,AppleGaramond,80,azul_ardosia,azul,True
+noticia747_amostra2.jpg,747,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,-20,AppleGaramond,40,azul_medio,azul,True
+noticia94_amostra2.jpg,94,Bolsonaro não chamou franceses de ingleses ao se solidarizar por Notre-Dame | Aos Fatos,True,-15,ModernSerif,60,azul_ardosia,azul,True
+noticia863_amostra2.jpg,863,#Verificamos:  falso que Lula tenha contratado assassino Bala de Prata para dar um jeito em Moro,True,-30,ModernSerif,40,azul_ardosia,azul,False
+noticia593_amostra1.jpg,593,Checamos três críticas de Gilmar Mendes à Justiça criminal - Agência Pública,False,-20,NixieOne,80,azul_ardosia,azul,True
+noticia600_amostra1.jpg,600,Exageros e imprecisões marcam discurso de Lula em caravana - Agência Pública,True,-30,NixieOne,40,azul_ardosia,azul,True
+noticia521_amostra0.jpg,521,Afif usa dado falso e número sem contexto sobre empresas - Agência Pública,False,-30,Timeless,60,azul_ardosia,azul,False
+noticia1133_amostra2.jpg,1133,#Verificamos: Vídeo com funcionário roubando malas em avião não foi feito no Brasil,True,-30,KGLegoHouse,40,azul_medio,azul,False
+noticia353_amostra2.jpg,353,"Para favorecer desempenho de Lula, página omite que pesquisa foi feita só em MG | Aos Fatos",False,-15,TypeMachine,80,azul_ardosia,azul,True
+noticia665_amostra1.jpg,665,Vídeo que mostra policiais quebrando vidros em Brasília é falso - Agência Pública,True,-25,KGSorryNotSorry,60,branco,azul,False
+noticia268_amostra1.jpg,268,"Livro de Haddad não cita 'mandamentos de Lênin', que também são falsos; veja foto | Aos Fatos",True,-25,KGLegoHouse,60,azul_ardosia,azul,False
+noticia88_amostra2.jpg,88,Carta a Lula que circula nas redes não foi escrita pela cantora Maria Bethânia | Aos Fatos,True,-15,ModernSerif,40,branco,azul,True
+noticia156_amostra1.jpg,156,Morte de bombeiro durante resgate em Brumadinho é notícia falsa | Aos Fatos,True,-30,NixieOne,40,preto,azul_ardosia,True
+noticia328_amostra2.jpg,328,Não é verdade que agressor de Bolsonaro é filiado ao PDT | Aos Fatos,True,-20,KGSorryNotSorry,60,preto,azul_ardosia,True
+noticia1039_amostra2.jpg,1039,#Verificamos: Vídeo de mulher jogando lixo na rua não foi gravado durante a chuva no RJ,True,-25,KGLegoHouse,40,azul_escuro,azul_ardosia,False
+noticia545_amostra0.jpg,545,"Em artigo escrito da prisão, Lula distorce dados - Agência Pública",False,-20,ModernSerif,80,preto,azul_ardosia,False
+noticia989_amostra0.jpg,989,#Verificamos:  falso que Moro tenha afastado promotor que investigava Flávio Bolsonaro e delegado do caso Marielle,True,-30,KGSorryNotSorry,40,preto,azul_ardosia,False
+noticia135_amostra1.jpg,135,É falso que políticos não pagam IR nem contribuem para a Previdência | Aos Fatos,True,-25,KGLegoHouse,60,preto,azul_ardosia,True
+noticia192_amostra2.jpg,192,Currículo de professora universitária do Amazonas é atribuído à mulher do vice-presidente Mourão | Aos Fatos,True,-25,TypeMachine,80,azul_escuro,azul_ardosia,False
+noticia465_amostra0.jpg,465,"Em 5 frases dos candidatos, o que é certo e errado sobre educação - Agência Pública",True,-25,TypeMachine,60,azul_escuro,azul_ardosia,True
+noticia760_amostra2.jpg,760,Checamos 4 frases sobre impeachment e planos de Temer - Agência Pública,False,-30,NixieOne,60,azul,azul_ardosia,False
+noticia798_amostra1.jpg,798,#Verificamos: sete boatos e dois fatos sobre a reforma da previdência em redes sociais,False,-20,KGSorryNotSorry,80,azul,azul_ardosia,False
+noticia630_amostra2.jpg,630,"Meirelles recebeu R$ 50 milhões no cargo, mas repasse não é irregular - Agência Pública",True,-30,TypeMachine,40,preto,azul_ardosia,False
+noticia1111_amostra1.jpg,1111,#Verificamos: Galeria de imagens sobre tempestade em Foz do Iguaçu mistura fotos verdadeiras e falsas,False,-15,AppleGaramond,40,azul,azul_ardosia,False
+noticia468_amostra1.jpg,468,Erros e acertos dos candidatos em 5 frases sobre saúde - Agência Pública,False,-25,NixieOne,40,azul,azul_ardosia,False
+noticia953_amostra2.jpg,953,#Verificamos: Imagem de frutas e legumes submersos em água suja não é da Ceasa-RJ,True,-15,KGLegoHouse,40,azul_escuro,azul_ardosia,False
+noticia342_amostra2.jpg,342,França não aprovou lei permitindo que crianças consintam em fazer sexo com adultos | Aos Fatos,True,-25,ModernSerif,60,azul,azul_ardosia,True
+noticia138_amostra2.jpg,138,Damares não cancelou indenizações de anistiados políticos | Aos Fatos,True,-30,ComicSansMS3,60,azul_escuro,azul_ardosia,True
+noticia387_amostra2.jpg,387,Verdades e mentiras misturam-se em corrente contra Haddad - Agência Pública,False,-15,ModernSerif,40,azul,azul_ardosia,True
+noticia848_amostra2.jpg,848,"#Verificamos: Imagem faz acusações falsas contra Glenn Greenwald, David Miranda e Jean Wyllys",True,-30,ComicSansMS3,80,preto,azul_ardosia,False
+noticia661_amostra2.jpg,661,Checamos o vídeo de Doria sobre a Cracolândia - Agência Pública,False,-25,ModernSerif,80,preto,azul_ardosia,True
+noticia403_amostra1.jpg,403,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,True,-20,ComicSansMS3,40,azul,azul_ardosia,True
+noticia664_amostra2.jpg,664,Donos da JBS saíram totalmente impunes com delação - Agência Pública,False,-25,AppleGaramond,40,preto,azul_ardosia,False
+noticia825_amostra1.jpg,825,#Verificamos:  montagem foto de manifestante com cartaz 'Sergio Moro é bom pra burro!',True,-30,KGLegoHouse,60,azul,azul_ardosia,False
+noticia964_amostra0.jpg,964,#Verificamos:  falso que Thiago Macaco foi identificado como assassino de Marielle,True,-15,KGLegoHouse,80,azul_escuro,azul_ardosia,False
+noticia288_amostra1.jpg,288,Uso de camiseta com inscrição de candidato não anula voto | Aos Fatos,True,-20,ComicSansMS3,40,preto,azul_ardosia,True
+noticia69_amostra2.jpg,69,É falso que policiais de 12 estados farão paralisação no dia 26 em apoio a Bolsonaro | Aos Fatos,True,-15,KGSorryNotSorry,60,azul_escuro,azul_ardosia,False
+noticia1236_amostra1.jpg,1236,#Verificamos: Jean Wyllys não recebeu convite para ser Ministro da Educação de Haddad,True,-25,NixieOne,40,preto,azul_ardosia,False
+noticia429_amostra2.jpg,429,"Com dado discutível, Alckmin diz que homicídios em Washington e Chicago superam SP - Agência Pública",False,-25,KGLegoHouse,60,azul_escuro,azul_ardosia,False
+noticia152_amostra0.jpg,152,Presidente da China não declarou III Guerra Mundial; legendas em vídeo são falsas | Aos Fatos,True,-25,NixieOne,60,preto,azul_ardosia,True
+noticia1245_amostra0.jpg,1245,"#Verificamos: Imagem de jovem que ""se esfaqueou"" por Bolsonaro é falsa",True,-20,KGSorryNotSorry,80,azul_ardosia,azul_escuro,True
+noticia1302_amostra0.jpg,1302,#Verificamos: Temer não oficializa fim do projeto Farmácia Popular,True,-30,AppleGaramond,40,azul_ardosia,azul_escuro,False
+noticia842_amostra0.jpg,842,#Verificamos: Teori Zavascki não disse que 'método do juiz Moro é medieval,True,-20,ModernSerif,80,azul_ardosia,azul_escuro,True
+noticia1109_amostra2.jpg,1109,Foto de Maduro de mãos dadas com outro homem é montagem,True,-20,ComicSansMS3,80,azul_medio,azul_escuro,True
+noticia85_amostra0.jpg,85,É falso que inverno de 2019 será o mais frio dos últimos cem anos no Brasil | Aos Fatos,True,-20,ModernSerif,80,azul_medio,azul_escuro,False
+noticia670_amostra0.jpg,670,Parlamentar distorce informações ao acusar PT de desempregar 14 milhões - Agência Pública,False,-20,KGLegoHouse,40,azul_ardosia,azul_escuro,True
+noticia1139_amostra2.jpg,1139,#Verificamos:  falsa e velha 'notícia' de que Perrella assumirá cargo no ministério dos Esportes,True,-20,KGLegoHouse,60,azul_medio,azul_escuro,False
+noticia414_amostra2.jpg,414,Checamos os economistas dos 5 principais candidatos - Agência Pública,False,-25,Timeless,40,azul_medio,azul_escuro,False
+noticia1248_amostra1.jpg,1248,#Verificamos: é falsa lista que coloca Bíblia de Mogúncia e primeira edição de Os Lusíadas entre itens queimados no Museu Nacional,True,-20,KGSorryNotSorry,80,azul_ardosia,azul_escuro,False
+noticia852_amostra2.jpg,852,#Verificamos:  antiga obra do Exército no Pantanal atribuída ao governo Bolsonaro,True,-15,NixieOne,40,azul_medio,azul_escuro,False
+noticia986_amostra0.jpg,986,#Verificamos:  falsa imagem que mostra Trump e Bolsonaro em outdoor digital,True,-25,KGSorryNotSorry,80,branco,azul_escuro,False
+noticia154_amostra0.jpg,154,Paulo Guedes não disse que 'filho de pobre tem tara por fazer faculdade' | Aos Fatos,True,-20,AppleGaramond,40,branco,azul_escuro,False
+noticia1166_amostra0.jpg,1166,Homem de braços dados com Lula e Dilma em foto não é Adélio,True,-30,ComicSansMS3,40,branco,azul_escuro,False
+noticia51_amostra1.jpg,51,Foto de marcha Lula Livre é compartilhada como se fosse de ato pela educação | Aos Fatos,True,-20,ComicSansMS3,60,azul_medio,azul_escuro,True
+noticia344_amostra0.jpg,344,Bolsonaro não foi citado como 'próximo presidente' no Programa Silvio Santos | Aos Fatos,False,-20,NixieOne,40,azul_medio,azul_escuro,True
+noticia1105_amostra1.jpg,1105,#Verificamos: Loira beijada por Lula após missa não é Gleisi Hoffmann,True,-25,TypeMachine,80,branco,azul_escuro,False
+noticia1089_amostra1.jpg,1089,falsa notícia de que Paulo Guedes anunciou o fim do auxílio-reclusão,True,-20,KGLegoHouse,80,azul_medio,azul_escuro,False
+noticia103_amostra0.jpg,103,Jovem seminu em foto da Parada LGBTQ de Atenas não é o deputado Zeca Dirceu | Aos Fatos,True,-15,ModernSerif,40,branco,azul_escuro,False
+noticia950_amostra2.jpg,950,#Verificamos:  falso que PT tenha ingressado com ação para suspender 13 do Bolsa Família,True,-30,ModernSerif,60,azul_ardosia,azul_escuro,True
+noticia326_amostra1.jpg,326,Polícia Federal não descobriu esquema para o assassinato de Jair Bolsonaro | Aos Fatos,True,-25,KGLegoHouse,80,azul_medio,azul_escuro,False
+noticia1147_amostra0.jpg,1147,#Verificamos:  falsa informação de que Moro recebe salário sem trabalhar da UFPR,True,-15,AppleGaramond,80,branco,azul_escuro,True
+noticia876_amostra1.jpg,876,#Verificamos: Charge que mostra Bolsonaro como protetor da nação não foi publicada na revista Time,True,-30,NixieOne,80,azul_medio,azul_escuro,True
+noticia468_amostra0.jpg,468,Erros e acertos dos candidatos em 5 frases sobre saúde - Agência Pública,False,-20,KGLegoHouse,80,azul_ardosia,azul_escuro,False
+noticia117_amostra0.jpg,117,"Homem em foto com Flávio Bolsonaro é assessor do senador, não acusado de matar Marielle | Aos Fatos",True,-20,NixieOne,80,azul_ardosia,azul_escuro,False
+noticia631_amostra2.jpg,631,Checamos 8 frases da votação da denúncia contra Temer - Agência Pública,False,-30,KGLegoHouse,40,azul_medio,azul_escuro,False
+noticia913_amostra1.jpg,913,#Verificamos: Projeto Atirador Mirim do Exército não ensina crianças a atirar,True,-15,ModernSerif,60,branco,azul_escuro,False
+noticia992_amostra2.jpg,992,#Verificamos:  falso que orçamento federal para publicidade seja de apenas R$ 150 milhões para 2019,False,-20,KGLegoHouse,80,azul_medio,azul_escuro,False
+noticia91_amostra1.jpg,91,Meme falseia e distorce dados sobre tramitação de processo de Lula na Justiça | Aos Fatos,True,-15,AppleGaramond,80,azul_medio,azul_escuro,True
+noticia236_amostra2.jpg,236,Dilma não participou de atentado que matou soldado em 1968 | Aos Fatos,True,-15,TypeMachine,40,branco,azul_escuro,False
+noticia1232_amostra2.jpg,1232,#Verificamos: São falsas capas de revistas com diretor da OEA reconhecendo fraude nas urnas,True,-30,Timeless,80,azul_medio,azul_escuro,False
+noticia648_amostra0.jpg,648,Checamos o que o MBL diz sobre regime semiaberto - Agência Pública,False,-20,Timeless,40,azul_medio,azul_escuro,True
+noticia262_amostra2.jpg,262,Jean Wyllys não corre o risco de perder vaga na Câmara | Aos Fatos,True,-25,KGLegoHouse,80,azul_ardosia,azul_escuro,False
+noticia677_amostra1.jpg,677,Checamos 8 frases de Jair Bolsonaro - Agência Pública,True,-15,ComicSansMS3,40,branco,azul_escuro,True
+noticia35_amostra2.jpg,35,É falso que governador do Maranhão trocou bandeira nacional pela comunista | Aos Fatos,True,-20,NixieOne,40,azul,azul_medio,False
+noticia1234_amostra2.jpg,1234,#Verificamos: Ataque virtual a repórter da Folha expõe foto de jornalista homônima,True,-20,KGLegoHouse,60,preto,azul_medio,False
+noticia441_amostra2.jpg,441,Checamos os 5 principais candidatos a vice-presidente - Agência Pública,False,-15,KGSorryNotSorry,60,preto,azul_medio,True
+noticia1194_amostra2.jpg,1194,#Verificamos: Luana Piovani não atacou artistas nem defendeu Bolsonaro em sua rede social,True,-20,Timeless,40,preto,azul_medio,False
+noticia799_amostra0.jpg,799,#Verificamos: sete boatos e dois fatos sobre a reforma da previdência em redes sociais,False,-15,NixieOne,60,azul,azul_medio,True
+noticia724_amostra1.jpg,724,"Checamos 7 frases de Rodrigo Maia sobre Cunha, CPMF, Bolsa Família e crise - Agência Pública",False,-25,KGLegoHouse,80,azul,azul_medio,True
+noticia67_amostra0.jpg,67,Montagem engana ao mostrar Bolsonaro em museu vendo vídeo de Lula | Aos Fatos,True,-20,KGLegoHouse,80,azul,azul_medio,True
+noticia562_amostra1.jpg,562,7 verdades e 5 mentiras de correntes sobre Joaquim Barbosa - Agência Pública,True,-15,KGSorryNotSorry,60,azul_escuro,azul_medio,False
+noticia506_amostra0.jpg,506,Levy Fidelix exagera impostos em medicamentos - Agência Pública,False,-20,Timeless,80,azul,azul_medio,True
+noticia912_amostra1.jpg,912,#Verificamos:  falso que Marina Silva entrou na Justiça para garantir a instalação de 8 mil radares,True,-25,TypeMachine,40,azul,azul_medio,True
+noticia1154_amostra1.jpg,1154,#Verificamos: Cuba não tem apenas dois cursos de Medicina,True,-20,AppleGaramond,40,azul_escuro,azul_medio,False
+noticia1068_amostra2.jpg,1068,"#Verificamos:  falso que, em 10 anos, patrimônio de Bolsonaro cresceu R$ 18 milhões",True,-30,ModernSerif,40,azul,azul_medio,False
+noticia896_amostra1.jpg,896,#Verificamos:  falso que Frei Betto tenha chamado Lula de oportunista e sem caráter no Roda Viva,True,-20,ComicSansMS3,60,azul_escuro,azul_medio,True
+noticia492_amostra2.jpg,492,Paulo Rabello acerta gasto em educação e erra mortes de negros - Agência Pública,True,-25,NixieOne,60,preto,azul_medio,False
+noticia1132_amostra2.jpg,1132,#Verificamos: São verdadeiras fotos de Bolsonaro com camisas de vários times,False,-30,KGLegoHouse,40,preto,azul_medio,False
+noticia1041_amostra1.jpg,1041,#Verificamos:  de 2014 e foi tirada em SP foto de Haddad com príncipe Harry,True,-25,NixieOne,80,azul_escuro,azul_medio,True
+noticia1189_amostra1.jpg,1189,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,True,-20,TypeMachine,80,azul,azul_medio,False
+noticia112_amostra0.jpg,112,Não é verdade que procurador-geral americano disse que a Lava Jato atende aos EUA | Aos Fatos,True,-15,NixieOne,40,preto,azul_medio,True
+noticia288_amostra2.jpg,288,Uso de camiseta com inscrição de candidato não anula voto | Aos Fatos,True,-20,ModernSerif,80,azul,azul_medio,True
+noticia1160_amostra0.jpg,1160,#Verificamos:  falso que advogado de agressor de Bolsonaro estava em audiência de Lula,True,-15,TypeMachine,80,preto,azul_medio,True
+noticia623_amostra1.jpg,623,"Distritão desperdiça votos, atrapalha renovação e dificulta eleição de minorias - Agência Pública",False,-30,NixieOne,80,azul,azul_medio,True
+noticia1295_amostra0.jpg,1295,#Verificamos: Juiz Sérgio Moro não está muito ruim de saúde,True,-15,ModernSerif,80,azul_escuro,azul_medio,False
+noticia1301_amostra0.jpg,1301,#Verificamos: não há pesquisa que aponta que 94% da sociedade brasileira quer intervenção militar,True,-30,KGLegoHouse,80,azul_escuro,azul_medio,True
+noticia1223_amostra2.jpg,1223,"#Verificamos: Datena fez vídeo de apoio a Alckmin, e não a Bolsonaro",True,-25,ComicSansMS3,40,azul,azul_medio,False
+noticia935_amostra0.jpg,935,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,-15,AppleGaramond,80,azul,azul_medio,False
+noticia685_amostra2.jpg,685,Ministro usa informação falsa ao criticar Dilma por transposição do São Francisco - Agência Pública,True,-25,ComicSansMS3,60,preto,azul_medio,False
+noticia186_amostra0.jpg,186,É falso que Moro transferiu 60 criminosos do Ceará para presídios federais; foto usada em post é de 2017 | Aos Fatos,True,-30,TypeMachine,80,preto,azul_medio,False
+noticia146_amostra1.jpg,146,Vídeo de Boechat em 2011 viraliza como se fosse da véspera da morte do jornalista | Aos Fatos,True,-30,ComicSansMS3,80,azul,azul_medio,False
+noticia1090_amostra2.jpg,1090,Fotos de massacre contra índios que circulam no Facebook são antigas,True,-15,KGSorryNotSorry,80,preto,azul_medio,False
+noticia91_amostra2.jpg,91,Meme falseia e distorce dados sobre tramitação de processo de Lula na Justiça | Aos Fatos,True,-15,TypeMachine,40,azul,azul_medio,False
+noticia347_amostra2.jpg,347,Jornal paranaense não publicou que Moro 'deixou o Brasil em escombros' | Aos Fatos,True,-30,KGLegoHouse,80,azul,azul_medio,True
+noticia888_amostra0.jpg,888,#Verificamos:  antiga notícia de que Moro foi escolhido 13 maior líder do mundo pela Fortune,True,-20,Timeless,60,azul_escuro,azul_medio,True
+noticia984_amostra0.jpg,984,#Verificamos: Foto de '2 estrada que Bolsonaro inaugurou no Nordeste' mostra rodovia no RJ,True,-25,NixieOne,40,preto,azul_medio,False
+noticia63_amostra0.jpg,63,Tabela que compara cortes na Educação subestima valor bloqueado por Bolsonaro | Aos Fatos,False,-25,ComicSansMS3,80,azul,branco,False
+noticia1219_amostra1.jpg,1219,#Verificamos: general Mourão não propôs confisco da poupança,True,-25,ModernSerif,80,preto,branco,False
+noticia377_amostra0.jpg,377,Haddad exagera e Bolsonaro erra em frases sobre educação - Agência Pública,True,-25,AppleGaramond,40,preto,branco,True
+noticia1178_amostra2.jpg,1178,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,False,-25,AppleGaramond,40,azul_escuro,branco,False
+noticia681_amostra1.jpg,681,Checamos 8 frases de Jair Bolsonaro - Agência Pública,False,-15,ModernSerif,60,azul_escuro,branco,False
+noticia637_amostra0.jpg,637,Checamos 8 frases da votação da denúncia contra Temer - Agência Pública,False,-25,AppleGaramond,80,azul_escuro,branco,False
+noticia95_amostra0.jpg,95,"Citado por Haddad, termo 'Bolsa Farelo' foi criado por Bolsonaro; meme distorce contexto | Aos Fatos",False,-30,TypeMachine,60,azul,branco,True
+noticia459_amostra2.jpg,459,Presidenciáveis erram ou omitem contexto sobre meio ambiente - Agência Pública,True,-25,ComicSansMS3,80,azul,branco,False
+noticia401_amostra2.jpg,401,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,True,-30,TypeMachine,80,azul,branco,True
+noticia814_amostra1.jpg,814,#Verificamos: Moro não disse que teria que prender deputados e fechar Congresso,True,-15,NixieOne,40,azul,branco,False
+noticia1107_amostra1.jpg,1107,falsa imagem em que Aécio aparece beijando Moro,True,-25,ModernSerif,60,azul_escuro,branco,False
+noticia1051_amostra0.jpg,1051,#Verificamos:  falso vídeo com pessoas salvas por israelenses em Brumadinho,True,-30,AppleGaramond,40,preto,branco,True
+noticia797_amostra0.jpg,797,#Verificamos: sete boatos e dois fatos sobre a reforma da previdência em redes sociais,True,-30,ComicSansMS3,80,azul,branco,False
+noticia398_amostra1.jpg,398,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,False,-30,KGSorryNotSorry,80,azul_escuro,branco,False
+noticia1083_amostra0.jpg,1083,falso que filho de Lula tem avião de US$ 50 milhões,True,-25,AppleGaramond,40,azul_escuro,branco,True
+noticia1026_amostra1.jpg,1026,#Verificamos: Não é da Venezuela vídeo que mostra fraude na entrega de merenda a crianças,True,-25,TypeMachine,80,azul_escuro,branco,True
+noticia1165_amostra2.jpg,1165,#Verificamos: PT acionou CNJ para impedir posse de Moro no ministério,False,-30,AppleGaramond,60,azul,branco,True
+noticia107_amostra2.jpg,107,É falso que Israel doou ao Brasil 15 helicópteros; vídeo mostra aeronave turca | Aos Fatos,True,-15,ModernSerif,40,azul_escuro,branco,False
+noticia251_amostra1.jpg,251,Vídeo engana ao dizer que Datafolha não entrevistou eleitor de Bolsonaro | Aos Fatos,True,-30,KGSorryNotSorry,60,preto,branco,False
+noticia1117_amostra1.jpg,1117,#Verificamos: China não sugeriu pena de morte para políticos corruptos do Brasil,True,-30,Timeless,40,preto,branco,False
+noticia563_amostra0.jpg,563,"Os acertos, exageros e erros de Guilherme Boulos - Agência Pública",False,-30,NixieOne,40,azul,branco,True
+noticia1271_amostra1.jpg,1271,#Verificamos: Twitter não removeu menções a Bolsonaro durante debate na Band,True,-30,ModernSerif,60,preto,branco,True
+noticia1286_amostra0.jpg,1286,#Verificamos: Trump não vai intervir militarmente no Brasil para acabar com a corrupção,True,-15,KGLegoHouse,40,azul,branco,False
+noticia1205_amostra2.jpg,1205,#Verificamos: TSE não trocou empresa responsável pela divulgação da apuração,True,-30,KGLegoHouse,60,azul_escuro,branco,False
+noticia874_amostra1.jpg,874,#Verificamos:  montagem foto de Bolsonaro assistindo a vídeo de Lula em museu,True,-30,AppleGaramond,60,preto,branco,False
+noticia592_amostra0.jpg,592,Checamos três críticas de Gilmar Mendes à Justiça criminal - Agência Pública,True,-20,AppleGaramond,60,azul_escuro,branco,False
+noticia160_amostra1.jpg,160,"Homem em foto com Jair e Flávio Bolsonaro é ator de 'Tropa de Elite', não miliciano foragido | Aos Fatos",True,-15,AppleGaramond,40,azul,branco,True
+noticia145_amostra2.jpg,145,"Ex-vereador que tinha R$ 1,5 milhão enterrados não tem relação com Flávio Bolsonaro | Aos Fatos",True,-25,TypeMachine,60,preto,branco,True
+noticia1062_amostra2.jpg,1062,falso que Lindbergh voltaria ao Senado se Flavio Bolsonaro renunciasse,True,-15,TypeMachine,40,azul,branco,True
+noticia96_amostra1.jpg,96,"Vídeo mostra torcida do Bahia em 2018, não manifestação 'Lula livre' | Aos Fatos",True,-25,NixieOne,80,preto,branco,False
+noticia326_amostra2.jpg,326,Polícia Federal não descobriu esquema para o assassinato de Jair Bolsonaro | Aos Fatos,True,-20,ModernSerif,40,preto,branco,True
+noticia778_amostra0.jpg,778,Blefes e meias-verdades na festa do PMDB - Agência Pública,True,-20,Timeless,80,azul_escuro,branco,True
+noticia973_amostra1.jpg,973,"#Verificamos:  falso que canibal comeu 23 entregadores de pizza, seis testemunhas de Jeová e dois carteiros nos últimos sete anos",True,-20,ModernSerif,80,azul_medio,preto,False
+noticia600_amostra2.jpg,600,Exageros e imprecisões marcam discurso de Lula em caravana - Agência Pública,True,-25,AppleGaramond,40,branco,preto,False
+noticia1292_amostra0.jpg,1292,#Verificamos: Bolsonaro não convidou Frota para ser ministro da Cultura,True,-20,Timeless,60,azul_medio,preto,True
+noticia1297_amostra0.jpg,1297,#Verificamos: General Villas Bôas não anunciou intervenção militar,True,-30,AppleGaramond,60,branco,preto,True
+noticia93_amostra0.jpg,93,Marcelo Odebrecht não disse que governos do PT enviaram dinheiro para traficantes | Aos Fatos,True,-20,KGSorryNotSorry,80,azul_ardosia,preto,False
+noticia671_amostra1.jpg,671,"Marina exagera ao acusar PT, PMDB e PSDB de se unirem em votações - Agência Pública",False,-25,AppleGaramond,40,azul_ardosia,preto,False
+noticia1066_amostra0.jpg,1066,#Verificamos:  falso que integrantes do MP-RJ participaram de protesto com camisetas contra o golpe,True,-30,NixieOne,40,branco,preto,True
+noticia1258_amostra1.jpg,1258,#Verificamos: textos e imagens sobre a crise migratória em Roraima misturam dados certos e errados,False,-15,ModernSerif,60,branco,preto,True
+noticia489_amostra0.jpg,489,"Ciro Gomes exagera dados sobre trabalho, impostos e segurança - Agência Pública",False,-15,AppleGaramond,80,azul_ardosia,preto,True
+noticia923_amostra1.jpg,923,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,-25,TypeMachine,60,azul_ardosia,preto,False
+noticia622_amostra2.jpg,622,Decisão de juiz sobre acusado de ejacular em jovem no ônibus é discutível - Agência Pública,False,-25,ModernSerif,40,azul_ardosia,preto,True
+noticia170_amostra1.jpg,170,Vídeo e posts tentam vincular Jean Wyllys a Adélio usando informações falsas | Aos Fatos,True,-30,ModernSerif,60,azul_ardosia,preto,False
+noticia1158_amostra1.jpg,1158,#Verificamos:  verdade que Bolsonaro quis impedir familiares de médicos estrangeiros de trabalhar no Brasil,False,-30,TypeMachine,60,azul_medio,preto,False
+noticia55_amostra1.jpg,55,Montagem insere frases falsas em cartazes de manifestantes pró-Bolsonaro | Aos Fatos,True,-15,NixieOne,60,azul_medio,preto,True
+noticia441_amostra1.jpg,441,Checamos os 5 principais candidatos a vice-presidente - Agência Pública,False,-15,ModernSerif,80,azul_medio,preto,False
+noticia1094_amostra2.jpg,1094,#Verificamos: Preta Gil não usou Lei Rouanet para pagar casamento,True,-30,TypeMachine,40,branco,preto,True
+noticia1106_amostra2.jpg,1106,#Verificamos: Jean Wyllys não convidou 'dezenas de ativistas para ocuparem galeria na posse de Bolsonaro',True,-30,TypeMachine,40,branco,preto,False
+noticia109_amostra0.jpg,109,É falso que Lula aparece na lista de pessoas mais ricas do mundo da revista Forbes | Aos Fatos,True,-20,Timeless,40,branco,preto,False
+noticia979_amostra2.jpg,979,#Verificamos:  antiga foto de poço perfurado pelo Exército no Nordeste,True,-15,NixieOne,40,azul_ardosia,preto,True
+noticia437_amostra0.jpg,437,Checamos os 5 principais candidatos a vice-presidente - Agência Pública,True,-30,ModernSerif,60,azul_ardosia,preto,True
+noticia1275_amostra2.jpg,1275,Agência Lupa - #Verificamos: Marco Antônio Cabral não tirou sobrenome do pai,True,-25,KGLegoHouse,60,azul_medio,preto,True
+noticia610_amostra2.jpg,610,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,False,-15,ModernSerif,80,azul_medio,preto,True
+noticia794_amostra0.jpg,794,#Verificamos:  falso que comer carne de porco pode causar 'vermes no coração',True,-30,TypeMachine,80,azul_ardosia,preto,True
+noticia145_amostra1.jpg,145,"Ex-vereador que tinha R$ 1,5 milhão enterrados não tem relação com Flávio Bolsonaro | Aos Fatos",True,-30,TypeMachine,60,branco,preto,False
+noticia1282_amostra0.jpg,1282,#Verificamos: é falsa notícia sobre idosa presa e estuprada por não pagar a pensão do neto,True,-25,NixieOne,60,azul_ardosia,preto,False
+noticia951_amostra0.jpg,951,#Verificamos:  falso que projeto de Maria do Rosário transforme legítima defesa em crime hediondo,True,-20,NixieOne,60,azul_medio,preto,False
+noticia1035_amostra0.jpg,1035,#Verificamos: Homem ao lado de Bolsonaro em foto não é foragido pelo assassinato de Marielle,True,-15,TypeMachine,80,azul_ardosia,preto,True
+noticia100_amostra0.jpg,100,PT não entrou com ação judicial para barrar 13º do Bolsa Família | Aos Fatos,True,-25,Timeless,60,branco,preto,True
+noticia242_amostra0.jpg,242,Não é verdade que urna no Pará anulou voto para Jair Bolsonaro | Aos Fatos,True,-30,AppleGaramond,80,azul_medio,preto,False
+noticia972_amostra2.jpg,972,#Verificamos: Procurador Geral dos EUA não disse que Lava Jato foi criada para atender a interesses americanos,True,-20,Timeless,80,azul_medio,preto,True
+noticia905_amostra2.jpg,905,"#Verificamos: Casas que aparecem em publicação não são de Lula, Dilma e Gleisi",True,-30,ModernSerif,80,azul_medio,preto,False
+noticia363_amostra1.jpg,363,Michel Temer não vai apresentar carta de renúncia; notícia é falsa | Aos Fatos,False,-20,ComicSansMS3,40,azul_ardosia,preto,True
+noticia818_amostra2.jpg,818,#Verificamos:  montagem foto de Maria do Rosário com camisa do MBL,True,-15,Timeless,40,branco,preto,True
+noticia604_amostra1.jpg,604,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,True,30,Timeless,80,azul_medio,azul,False
+noticia432_amostra2.jpg,432,Haddad acerta ao falar que pobres pagam mais impostos - Agência Pública,False,25,TypeMachine,40,azul_ardosia,azul,False
+noticia227_amostra0.jpg,227,Vídeo viral de médica reúne várias informações falsas sobre Mais Médicos | Aos Fatos,True,20,TypeMachine,60,azul_medio,azul,True
+noticia338_amostra2.jpg,338,Não é verdade que marido de Marina Silva é 'um dos maiores desmatadores da Amazônia' | Aos Fatos,True,25,NixieOne,60,azul_ardosia,azul,False
+noticia1198_amostra0.jpg,1198,#Verificamos:  falsa foto de Trump com camiseta pró-Bolsonaro,True,20,KGSorryNotSorry,80,azul_ardosia,azul,True
+noticia610_amostra0.jpg,610,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,False,30,ComicSansMS3,40,azul_medio,azul,True
+noticia748_amostra1.jpg,748,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,20,KGLegoHouse,60,azul_ardosia,azul,True
+noticia1082_amostra2.jpg,1082,falso que filho de Lula tem avião de US$ 50 milhões,True,20,AppleGaramond,40,branco,azul,True
+noticia858_amostra2.jpg,858,#Verificamos:  montagem cartaz com erros de ortografia em ato pró-Bolsonaro,True,20,KGSorryNotSorry,60,azul_medio,azul,True
+noticia283_amostra0.jpg,283,Boletim de urna em que votação de Haddad é maior do que o total de eleitores é falso | Aos Fatos,True,30,Timeless,60,azul_ardosia,azul,False
+noticia992_amostra0.jpg,992,#Verificamos:  falso que orçamento federal para publicidade seja de apenas R$ 150 milhões para 2019,False,20,TypeMachine,80,branco,azul,False
+noticia315_amostra2.jpg,315,TSE não entregou códigos de segurança das urnas a venezuelanos; licitação citada sequer ocorreu | Aos Fatos,False,20,KGLegoHouse,40,branco,azul,False
+noticia717_amostra0.jpg,717,Checamos 4 argumentos dos senadores sobre a PEC dos gastos e contas públicas - Agência Pública,False,25,TypeMachine,80,azul_medio,azul,True
+noticia71_amostra0.jpg,71,Meme que critica manifestações pela Educação usa fotos de protestos antigos | Aos Fatos,True,20,NixieOne,60,branco,azul,False
+noticia995_amostra1.jpg,995,#Verificamos:  falso que Fux tenha suspendido auxílio para anistiados da Ditadura,True,25,ComicSansMS3,40,azul_ardosia,azul,False
+noticia1023_amostra0.jpg,1023,falso que Dilma tenha proposto idade mínima de 95 anos para a aposentadoria,True,25,KGLegoHouse,40,azul_ardosia,azul,False
+noticia385_amostra1.jpg,385,"Pesquisa falsa coloca Bolsonaro com 52% e Haddad, com 48% - Agência Pública",True,30,AppleGaramond,40,azul_ardosia,azul,True
+noticia841_amostra0.jpg,841,#Verificamos:  falso que Lula tenha dito a ex-delegado que 'cortou o próprio dedo para não ter que trabalhar',True,30,Timeless,60,azul_ardosia,azul,True
+noticia978_amostra2.jpg,978,#Verificamos:  falso que Rodrigo Maia não pode presidir a Câmara porque nasceu no Chile,True,25,Timeless,60,azul_medio,azul,True
+noticia887_amostra2.jpg,887,#Verificamos:  antiga informação de que polícia encontrou maconha na UnB,True,30,ComicSansMS3,80,azul_medio,azul,False
+noticia575_amostra0.jpg,575,Correntes de WhatsApp espalham informações falsas sobre febre amarela - Agência Pública,False,25,ComicSansMS3,60,azul_escuro,azul_ardosia,False
+noticia420_amostra0.jpg,420,Checamos os economistas dos 5 principais candidatos - Agência Pública,False,30,KGLegoHouse,60,preto,azul_ardosia,True
+noticia234_amostra2.jpg,234,Dipirona não é importada da Venezuela nem está infectada por vírus mortal | Aos Fatos,True,30,KGSorryNotSorry,40,preto,azul_ardosia,True
+noticia337_amostra2.jpg,337,Imagens que mostram capa e conteúdo do chamado 'kit gay' são falsas | Aos Fatos,False,30,KGSorryNotSorry,80,azul_escuro,azul_ardosia,False
+noticia1217_amostra2.jpg,1217,"#Verificamos: Vídeo de urna que se autocompleta é montagem, diz Justiça Eleitoral",True,25,TypeMachine,80,azul_escuro,azul_ardosia,False
+noticia583_amostra2.jpg,583,Marina Silva usa dados falsos e imprecisos em discurso - Agência Pública,True,30,KGLegoHouse,40,azul,azul_ardosia,True
+noticia728_amostra1.jpg,728,"Checamos 7 frases de Rodrigo Maia sobre Cunha, CPMF, Bolsa Família e crise - Agência Pública",False,30,Timeless,60,preto,azul_ardosia,False
+noticia1127_amostra1.jpg,1127,#Verificamos:  verdade que Bolsonaro elogiou cavalaria norte-americana por dizimar índios,False,25,TypeMachine,40,preto,azul_ardosia,True
+noticia852_amostra0.jpg,852,#Verificamos:  antiga obra do Exército no Pantanal atribuída ao governo Bolsonaro,True,30,TypeMachine,40,azul,azul_ardosia,False
+noticia299_amostra2.jpg,299,Livro infantil que trata de incesto não foi distribuído pelo MEC na gestão Haddad | Aos Fatos,True,30,AppleGaramond,60,preto,azul_ardosia,True
+noticia991_amostra1.jpg,991,#Verificamos:  falso que padre Fábio de Melo tenha escrito que 'as armas não matam',True,25,Timeless,80,azul,azul_ardosia,True
+noticia301_amostra0.jpg,301,Mulher que acusa Ibope e Datafolha nunca foi funcionária e usa dados falsos sobre pesquisas | Aos Fatos,True,20,Timeless,80,azul_escuro,azul_ardosia,True
+noticia671_amostra2.jpg,671,"Marina exagera ao acusar PT, PMDB e PSDB de se unirem em votações - Agência Pública",False,20,TypeMachine,60,azul,azul_ardosia,True
+noticia30_amostra2.jpg,30,Lula não sugeriu assassinato de Palocci em áudio; gravação é falsa | Aos Fatos,True,25,NixieOne,80,azul,azul_ardosia,False
+noticia1015_amostra0.jpg,1015,#Verificamos:  de 2016 vídeo que mostra 'tanques de guerra na fronteira com a Venezuela',True,30,KGSorryNotSorry,80,preto,azul_ardosia,True
+noticia1071_amostra0.jpg,1071,#Verificamos:  falso que água de coco quente cura todos os tipos de câncer,True,30,NixieOne,80,preto,azul_ardosia,True
+noticia379_amostra0.jpg,379,Bolsonaro e Haddad erram dados sobre segurança pública - Agência Pública,True,20,KGSorryNotSorry,40,azul,azul_ardosia,False
+noticia845_amostra1.jpg,845,#Verificamos:  falso que Greenwald e Miranda foram acusados de 'atentar contra a segurança no Reino Unido',True,30,NixieOne,80,azul,azul_ardosia,True
+noticia975_amostra1.jpg,975,#Verificamos:  falso que Bolsonaro votou a favor de arquivamento de denúncias contra Temer,True,30,AppleGaramond,60,azul_escuro,azul_ardosia,False
+noticia904_amostra0.jpg,904,#Verificamos:  falsa capa da The Economist que coloca Lula como político mais corrupto do mundo,True,30,TypeMachine,60,azul_escuro,azul_ardosia,True
+noticia1052_amostra1.jpg,1052,#Verificamos:  falso vídeo de soldado israelense resgatando bebê em Brumadinho,True,30,ComicSansMS3,80,branco,azul_escuro,True
+noticia411_amostra0.jpg,411,Políticos do Brasil não são os mais caros do mundo - Agência Pública,True,25,KGLegoHouse,60,azul_medio,azul_escuro,False
+noticia1128_amostra2.jpg,1128,#Verificamos: Bolsonaro não contratou degustador por medo de envenenamento,True,30,NixieOne,40,branco,azul_escuro,False
+noticia1290_amostra2.jpg,1290,#Verificamos: Papa Francisco não enviou terço a Lula,False,30,KGLegoHouse,80,azul_medio,azul_escuro,True
+noticia767_amostra0.jpg,767,Checamos 12 argumentos pró e contra o impeachment - Agência Pública,False,30,ModernSerif,60,branco,azul_escuro,False
+noticia331_amostra2.jpg,331,Arnaldo Jabor não escreveu texto em que declara voto em Jair Bolsonaro | Aos Fatos,True,20,ModernSerif,40,azul_medio,azul_escuro,False
+noticia790_amostra1.jpg,790,#Verificamos:  falso que Aloysio Nunes e Zélia foram embaixadores em Washington,True,25,AppleGaramond,80,azul_medio,azul_escuro,False
+noticia817_amostra0.jpg,817,#Verificamos:  falsa capa da Veja que afirma que família Bolsonaro sabia do pó,True,30,ComicSansMS3,40,branco,azul_escuro,True
+noticia789_amostra1.jpg,789,#Verificamos:  falso que Aloysio Nunes e Zélia foram embaixadores em Washington,True,20,ComicSansMS3,80,azul_medio,azul_escuro,False
+noticia1165_amostra0.jpg,1165,#Verificamos: PT acionou CNJ para impedir posse de Moro no ministério,False,20,AppleGaramond,80,azul_ardosia,azul_escuro,False
+noticia164_amostra2.jpg,164,Mãe e irmã do agressor de Bolsonaro não trabalharam com Maria do Rosário | Aos Fatos,True,20,KGSorryNotSorry,60,azul_ardosia,azul_escuro,False
+noticia460_amostra0.jpg,460,Presidenciáveis erram ou omitem contexto sobre meio ambiente - Agência Pública,True,30,AppleGaramond,80,branco,azul_escuro,True
+noticia150_amostra2.jpg,150,Não é verdade que governo paga ‘Bolsa Ditadura’ a 20 mil anistiados políticos | Aos Fatos,True,20,KGSorryNotSorry,60,branco,azul_escuro,False
+noticia646_amostra0.jpg,646,Checamos o que o MBL diz sobre regime semiaberto - Agência Pública,False,30,KGLegoHouse,80,azul_medio,azul_escuro,True
+noticia267_amostra1.jpg,267,Não houve 'vazamento de áudio' de Haddad e Manuela em trama contra Exército | Aos Fatos,True,25,TypeMachine,60,branco,azul_escuro,True
+noticia333_amostra1.jpg,333,Imagem que mostra pesquisa Ibope em que Haddad estaria em 1º lugar é falsa | Aos Fatos,False,20,ModernSerif,60,azul_medio,azul_escuro,True
+noticia994_amostra0.jpg,994,#Verificamos:  falso que Flávio Bolsonaro tenha proposto legalização do porte de armas,True,20,NixieOne,40,branco,azul_escuro,True
+noticia923_amostra0.jpg,923,"#Verificamos: Publicação lista 31 ações de Bolsonaro em três meses, mas só sete são verdadeiras",False,30,KGSorryNotSorry,60,azul_medio,azul_escuro,True
+noticia778_amostra1.jpg,778,Blefes e meias-verdades na festa do PMDB - Agência Pública,True,20,AppleGaramond,60,branco,azul_escuro,False
+noticia603_amostra0.jpg,603,Dados falsos e omissões marcam Estatuto do Armamento - Agência Pública,False,25,TypeMachine,80,azul_ardosia,azul_escuro,False
+noticia1223_amostra1.jpg,1223,"#Verificamos: Datena fez vídeo de apoio a Alckmin, e não a Bolsonaro",True,25,ModernSerif,80,azul_medio,azul_escuro,True
+noticia163_amostra1.jpg,163,Vídeos de pessoas gritando ‘Fora Globo’ não foram gravados em Brumadinho | Aos Fatos,True,30,KGLegoHouse,60,branco,azul_escuro,False
+noticia99_amostra0.jpg,99,"Vídeo e fotos mostram hortifruti alagado em Rio das Pedras, não Ceasa-RJ | Aos Fatos",True,20,AppleGaramond,80,azul_medio,azul_escuro,False
+noticia54_amostra2.jpg,54,Fotos de erros em cartazes de manifestantes pró-governo são montagens | Aos Fatos,True,20,KGSorryNotSorry,60,azul_ardosia,azul_escuro,True
+noticia1288_amostra0.jpg,1288,#Verificamos: Dipirona importada da Venezuela não contém vírus,True,30,ModernSerif,40,azul_escuro,azul_medio,False
+noticia643_amostra0.jpg,643,PL do aborto se baseia em dados incorretos - Agência Pública,True,25,NixieOne,80,azul_escuro,azul_medio,True
+noticia315_amostra0.jpg,315,TSE não entregou códigos de segurança das urnas a venezuelanos; licitação citada sequer ocorreu | Aos Fatos,False,30,ComicSansMS3,80,azul,azul_medio,True
+noticia1094_amostra1.jpg,1094,#Verificamos: Preta Gil não usou Lei Rouanet para pagar casamento,True,20,ModernSerif,80,azul,azul_medio,True
+noticia419_amostra0.jpg,419,Checamos os economistas dos 5 principais candidatos - Agência Pública,False,30,KGSorryNotSorry,60,azul,azul_medio,False
+noticia133_amostra1.jpg,133,Bebianno não disse que facada foi armação de Bolsonaro; tweet é montagem | Aos Fatos,True,25,TypeMachine,40,preto,azul_medio,True
+noticia515_amostra1.jpg,515,Vera Lúcia erra dados sobre grandes empresas no Brasil - Agência Pública,False,20,ComicSansMS3,60,azul,azul_medio,False
+noticia669_amostra2.jpg,669,Gravação de Temer justifica impeachment - Agência Pública,False,20,NixieOne,80,preto,azul_medio,False
+noticia1159_amostra1.jpg,1159,#Verificamos: Estilista não disse que ternos de Lula foram os mais caros que já fez para um presidente,True,30,NixieOne,60,azul_escuro,azul_medio,True
+noticia541_amostra1.jpg,541,Imagem sobre trajetória de Pedro Parente faz acusações falsas - Agência Pública,False,30,AppleGaramond,40,preto,azul_medio,False
+noticia1050_amostra2.jpg,1050,falso que deputado europeu tenha gargalhado de pedido de Gleisi,True,30,KGLegoHouse,40,azul,azul_medio,False
+noticia1233_amostra0.jpg,1233,#Verificamos: São falsas capas de revistas com diretor da OEA reconhecendo fraude nas urnas,True,25,AppleGaramond,60,azul_escuro,azul_medio,False
+noticia771_amostra0.jpg,771,Checamos 12 argumentos pró e contra o impeachment - Agência Pública,False,30,Timeless,80,azul,azul_medio,False
+noticia173_amostra0.jpg,173,É falso que Lindbergh assume vaga no Senado se Flávio Bolsonaro perder o mandato | Aos Fatos,True,30,KGLegoHouse,60,azul_escuro,azul_medio,False
+noticia835_amostra2.jpg,835,#Verificamos:  falso que general Heleno pediu prisão de Paulo Henrique Amorim,True,25,KGLegoHouse,80,preto,azul_medio,True
+noticia673_amostra0.jpg,673,Reforma da Previdência: existe rombo na seguridade social - Agência Pública,False,25,KGSorryNotSorry,80,preto,azul_medio,True
+noticia125_amostra1.jpg,125,Foto de suspeito da morte de Marielle usando camisa de Lula é montagem | Aos Fatos,True,30,ComicSansMS3,80,azul,azul_medio,False
+noticia249_amostra1.jpg,249,Pesquisa atribuída ao BTG Pactual tem nova versão falsa | Aos Fatos,True,30,KGSorryNotSorry,40,preto,azul_medio,False
+noticia1272_amostra1.jpg,1272,#Verificamos: Twitter não removeu menções a Bolsonaro durante debate na Band,False,20,AppleGaramond,80,preto,azul_medio,True
+noticia1038_amostra1.jpg,1038,falsa legenda de vídeo na qual Xi Jinping ameaça Guerra Mundial,True,30,ComicSansMS3,40,azul_escuro,azul_medio,True
+noticia369_amostra1.jpg,369,Site divulga informação falsa sobre dinheiro para emendas de Bolsonaro | Aos Fatos,False,25,NixieOne,80,azul,azul_medio,True
+noticia480_amostra0.jpg,480,5 frases dos presidenciáveis sobre segurança pública - Agência Pública,True,20,ComicSansMS3,40,preto,branco,True
+noticia910_amostra1.jpg,910,#Verificamos:  falso que Bolsonaro tenha decretado o fim da obrigatoriedade do exame da OAB,True,30,ComicSansMS3,60,azul,branco,False
+noticia384_amostra2.jpg,384,Corrente falsa usa até homônimo para inflar processos contra Haddad - Agência Pública,True,20,KGSorryNotSorry,60,azul,branco,False
+noticia237_amostra0.jpg,237,Lula não é o dono do jornal 'Folha de S.Paulo' | Aos Fatos,True,20,TypeMachine,80,preto,branco,True
+noticia470_amostra0.jpg,470,Erros e acertos dos candidatos em 5 frases sobre saúde - Agência Pública,False,25,TypeMachine,80,azul,branco,True
+noticia1107_amostra0.jpg,1107,falsa imagem em que Aécio aparece beijando Moro,True,20,KGLegoHouse,40,azul_escuro,branco,True
+noticia398_amostra0.jpg,398,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,False,30,ModernSerif,60,azul_escuro,branco,True
+noticia753_amostra0.jpg,753,3 frases que mostram o poder de Cunha - Agência Pública,False,30,NixieOne,80,azul,branco,False
+noticia667_amostra1.jpg,667,"Pai de primo de Aécio confirma desabafo: ""Ele não honra a memória do pai e do avô"" - Agência Pública",False,20,AppleGaramond,60,azul,branco,True
+noticia200_amostra1.jpg,200,"Ex-vereador que tinha R$ 1,5 milhão enterrados no quintal foi do PSL e do PT; posts omitem filiações | Aos Fatos",False,20,TypeMachine,60,azul,branco,True
+noticia136_amostra1.jpg,136,Vídeo de tanques de guerra não foi gravado na fronteira com a Venezuela | Aos Fatos,True,20,NixieOne,40,preto,branco,True
+noticia1065_amostra1.jpg,1065,#Verificamos:  falso que policial foi estuprada e morta por menores do RJ com 32 facadas,True,20,ComicSansMS3,40,azul_escuro,branco,True
+noticia1268_amostra2.jpg,1268,#Verificamos: cuidado com santinhos com números de urna trocados,True,20,ModernSerif,80,azul_escuro,branco,False
+noticia748_amostra0.jpg,748,Verdades e mentiras sobre o pacotão de reajustes salariais - Agência Pública,False,20,NixieOne,40,azul,branco,False
+noticia1239_amostra2.jpg,1239,"#Verificamos: Guiné Equatorial não teve várias obras bilionárias feitas com dinheiro do BNDES, e Lula não perdoou dívida",True,30,ModernSerif,40,azul,branco,False
+noticia426_amostra1.jpg,426,Boulos subestima o número de presos provisórios - Agência Pública,False,25,AppleGaramond,40,preto,branco,False
+noticia589_amostra1.jpg,589,Marina Silva usa dados falsos e imprecisos em discurso - Agência Pública,True,25,ModernSerif,60,azul_escuro,branco,False
+noticia1245_amostra2.jpg,1245,"#Verificamos: Imagem de jovem que ""se esfaqueou"" por Bolsonaro é falsa",True,25,Timeless,60,preto,branco,False
+noticia399_amostra2.jpg,399,O que é falso ou verdadeiro em corrente contra Bolsonaro - Agência Pública,False,20,KGLegoHouse,40,preto,branco,False
+noticia558_amostra2.jpg,558,"Marina Silva omite processos, mas acerta sobre meio ambiente - Agência Pública",True,25,ComicSansMS3,80,preto,branco,False
+noticia884_amostra2.jpg,884,#Verificamos:  falso que alunos de universidade federal tenham criado ateliê de arte anal,True,20,Timeless,60,preto,branco,False
+noticia1118_amostra0.jpg,1118,#Verificamos:  falso que 180 perderão emprego com mudanças no Coaf,True,25,ModernSerif,60,preto,branco,False
+noticia642_amostra0.jpg,642,PL do aborto se baseia em dados incorretos - Agência Pública,False,20,ComicSansMS3,40,azul_medio,preto,False
+noticia1181_amostra2.jpg,1181,#VerificamosENEM: Checamos ao vivo informações que circulam nas redes,True,25,ModernSerif,40,azul_ardosia,preto,True
+noticia294_amostra2.jpg,294,Flavio Bolsonaro não usou camiseta com frases contra nordestinos; imagem é falsa | Aos Fatos,True,30,TypeMachine,60,azul_ardosia,preto,True
+noticia282_amostra0.jpg,282,Manuela D'Ávila não prometeu que 'a bandeira LGBT tremulará junto com a brasileira' | Aos Fatos,True,20,NixieOne,60,azul_medio,preto,False
+noticia1032_amostra2.jpg,1032,#Verificamos: Não foi feita na USP foto de prédio pichado que viraliza nas redes,True,25,KGLegoHouse,60,azul_ardosia,preto,False
+noticia502_amostra1.jpg,502,"Alckmin acerta evolução do PIB, mas usa dado falso sobre impostos - Agência Pública",False,25,NixieOne,40,azul_medio,preto,False
+noticia727_amostra0.jpg,727,"Checamos 7 frases de Rodrigo Maia sobre Cunha, CPMF, Bolsa Família e crise - Agência Pública",True,25,Timeless,60,azul_medio,preto,False
+noticia1221_amostra2.jpg,1221,falsa notícia de que PF apreendeu van com 152 urnas manipuladas,True,30,KGLegoHouse,40,azul_ardosia,preto,True
+noticia1302_amostra2.jpg,1302,#Verificamos: Temer não oficializa fim do projeto Farmácia Popular,True,25,ModernSerif,80,azul_medio,preto,True
+noticia551_amostra0.jpg,551,Meirelles defende governo Temer com dados falsos e distorção - Agência Pública,True,20,AppleGaramond,60,azul_ardosia,preto,True
+noticia351_amostra1.jpg,351,Lula não doou R$ 25 mi a terroristas; site distorce ajuda do Brasil a palestinos | Aos Fatos,True,25,AppleGaramond,80,branco,preto,False
+noticia1155_amostra2.jpg,1155,#Verificamos: Cuba não tem apenas dois cursos de Medicina,True,30,KGSorryNotSorry,40,azul_medio,preto,False
+noticia613_amostra0.jpg,613,Alimento para pobres elogiado por Doria não é completo em nutrientes - Agência Pública,True,30,KGLegoHouse,60,azul_medio,preto,False
+noticia597_amostra1.jpg,597,Exageros e imprecisões marcam discurso de Lula em caravana - Agência Pública,False,30,TypeMachine,80,azul_ardosia,preto,False
+noticia169_amostra0.jpg,169,Vídeos de desastres em Laos e em Mato Grosso são atribuídos a Brumadinho nas redes | Aos Fatos,True,30,AppleGaramond,40,azul_ardosia,preto,True
+noticia209_amostra1.jpg,209,É falso que príncipe Harry encontrou Haddad e mandou carta para Lula | Aos Fatos,True,30,TypeMachine,40,branco,preto,False
+noticia283_amostra2.jpg,283,Boletim de urna em que votação de Haddad é maior do que o total de eleitores é falso | Aos Fatos,True,25,KGSorryNotSorry,80,branco,preto,False
+noticia703_amostra0.jpg,703,Moraes acerta número de audiências de custódia de 2015 em SP - Agência Pública,False,20,KGSorryNotSorry,60,azul_ardosia,preto,False
+noticia1027_amostra0.jpg,1027,#Verificamos:  falso que bula confirme relação de vacina com autismo,True,30,NixieOne,40,azul_ardosia,preto,True
+noticia1132_amostra0.jpg,1132,#Verificamos: São verdadeiras fotos de Bolsonaro com camisas de vários times,False,20,ModernSerif,60,azul_medio,preto,False
+noticia189_amostra2.jpg,189,É falso que Paulo Guedes anunciou o fim do auxílio-reclusão | Aos Fatos,True,25,KGSorryNotSorry,40,azul_medio,preto,False
+noticia132_amostra1.jpg,132,Homem que representou diabo no desfile da Gaviões não morreu em acidente | Aos Fatos,True,20,AppleGaramond,80,azul_medio,preto,True
+noticia74_amostra2.jpg,74,Damares não revogará Lei Maria da Penha nem disse que texto ‘é do diabo’ | Aos Fatos,True,20,TypeMachine,60,branco,preto,False
+noticia239_amostra2.jpg,239,Mais uma corrente falseia resultados de pesquisas eleitorais | Aos Fatos,True,25,ComicSansMS3,60,branco,preto,False

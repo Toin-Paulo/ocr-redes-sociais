@@ -1,0 +1,26 @@
+# Credenciais -- NUNCA suba isso para o GitHub
+.env
+.env.*
+!.env.example
+credenciais-google.json
+*service-account*.json
+*credentials*.json
+
+# Ambiente Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Dados gerados (grandes, reproduzíveis pelo código -- não precisam ir no repo)
+dataset/
+demo_output/
+figuras/*.png
+resultados_ocr.csv
+resultados_classificacao*.csv
+resumo_classificacao*.csv
+*.pptx
+*.pdf
+
+# Cache do BERTimbau / modelos baixados
+bertimbau_checkpoints/
